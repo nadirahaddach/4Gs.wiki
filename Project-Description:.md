@@ -1,0 +1,2 @@
+# Description:
+The goal of this project is to create a page for new students at Del Norte. Being a new student can be very stressful so we want to make a centralized location for all the information a new student would need. Some features we plan on including are a Del Norte sports page, a map your schedule page, and a math paths page (all seen below). With this project we hope to make Del Norte a more welcoming place as well as 
