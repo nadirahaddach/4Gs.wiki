@@ -9,3 +9,5 @@
 1. When working on separate projects, branches are not necessary as there should not be any conflicts with merging. However if there does happen to be a conflict, work with the creator(s) of the code and successfully combine the code. 
 
 ## Steps on Successfully Creating A Branch and Managing Pull Requests
+1. First create a new branch in Git Hub and name is accordingly to the project you are working on.
+![Images](https://i.postimg.cc/G3f1WP7F/github-step-1.png)
