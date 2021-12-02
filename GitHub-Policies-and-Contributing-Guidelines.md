@@ -10,4 +10,6 @@
 
 ## Steps on Successfully Creating A Branch and Managing Pull Requests
 1. First create a new branch in Git Hub and name is accordingly to the project you are working on.
-![Images](https://i.postimg.cc/G3f1WP7F/github-step-1.png)
+![create a branch image](https://i.postimg.cc/G3f1WP7F/github-step-1.png)
+1. Then open IntelliJ and then update your project to receive the new branch onto your local device.
+
