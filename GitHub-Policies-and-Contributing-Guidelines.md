@@ -1,6 +1,7 @@
 # Basic Guidelines
 1. Always pull before starting your coding for the day
-1. Everyone push your code before 8pm Friday. Bria can check that all the codes meets the requirement.
+1. Everyone push your code before 8pm Friday. Bria can check that all the codes meets the requirement, and Jessie will deploy the page and test that everything works.
+1. The time that Nadira will finish the timebox and tickets is Friday at 6pm
 1. Make sure to commit your new changes often
 1. Only commit work that is your own
 1. Make sure that you have the .gitignore file in your IntelliJ
