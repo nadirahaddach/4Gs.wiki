@@ -1,6 +1,7 @@
 Outline for deployment
 
 * Deploy website everyday
+* Every Friday at 8PM, everyone stop pushing code so I can deploy.
 * Use cloud machine for deployment
 * Then, we have to set up Git for deployment (Wiki) (done?)
 * Get domain from either freenom.com or git (need to prove that I am a student).
