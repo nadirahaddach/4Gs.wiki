@@ -5,5 +5,9 @@
 5. The ReadME should be updated at least once a week
 6. Issues should only be moved or closed by the people assigned to them
 7. Every group member should ALWAYS have at least 1 open ticket
-7. Deploy twice and week Tuesday and Friday (see deployment policies for more specific)
-8. All projects should be the same and running by 8 AM on review day
+
+RELEASE DAY POLICY
+1. Freeze commits by Thursday at 9 PM
+2. 
+3. 
+4 
