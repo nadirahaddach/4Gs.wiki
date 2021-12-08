@@ -8,6 +8,6 @@
 
 RELEASE DAY POLICY
 1. Freeze commits by Thursday at 9 PM
-2. 
-3. 
-4 
+2. Deploy and pull Thursday after 9 PM
+3. Update Scrum board before 8 AM Friday
+4. ReadME timebox by 8 AM Friday
