@@ -22,3 +22,5 @@ What Paige Needs to work on
 #### Quiz's this week
 ![](https://i.postimg.cc/wMhrq60B/Screen-Shot-2022-01-06-at-11-22-30-AM.png)
 ![](https://i.postimg.cc/C5HvycxB/Screen-Shot-2022-01-06-at-11-22-26-AM.png)
+#### Corrections
+![](https://i.postimg.cc/bN4Gcp4n/Screen-Shot-2022-01-06-at-11-26-06-AM.png)
