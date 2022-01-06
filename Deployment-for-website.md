@@ -17,8 +17,6 @@ Update procedure: <link to deployment guid that contains procedure for someone t
 * source homesite/bin/activate
 * sudo systemctl start homesite.service
 * git pull
-* pip install -r requirements.txt
-* sudo systemctl restart homesite.service
 Nginx config: 
 server {
     listen 80;
