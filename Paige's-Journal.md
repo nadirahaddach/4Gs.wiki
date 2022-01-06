@@ -19,5 +19,5 @@ What Paige Needs to work on
 1. D. Design and evaluate computational solutions for a purpose
 3. B. Develop programs that incorporate abstractions
 5. B. Investigate computing innovations
-
+#### Quiz's this week
 
