@@ -24,3 +24,6 @@ What Paige Needs to work on
 ![](https://i.postimg.cc/C5HvycxB/Screen-Shot-2022-01-06-at-11-22-26-AM.png)
 #### Corrections
 ![](https://i.postimg.cc/bN4Gcp4n/Screen-Shot-2022-01-06-at-11-26-06-AM.png)
+- The first number displayed is 10 then 10 is also returned. Thus causing it to be returned again. 
+![](https://i.postimg.cc/NFm0Qr3r/Screen-Shot-2022-01-06-at-11-28-35-AM.png)
+![](https://i.postimg.cc/xCkCFZg5/Screen-Shot-2022-01-06-at-11-28-41-AM.png)
