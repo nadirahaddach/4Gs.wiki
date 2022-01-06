@@ -14,7 +14,6 @@
 3. Call the function 
 4. Success
 #### Practice AP test 
-##### what I need to work on
 What Paige Needs to work on
 1. C. Design and evaluate computational solutions for a purpose
 1. D. Design and evaluate computational solutions for a purpose
