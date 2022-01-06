@@ -20,4 +20,4 @@ What Paige Needs to work on
 3. B. Develop programs that incorporate abstractions
 5. B. Investigate computing innovations
 #### Quiz's this week
-![](https://postimg.cc/JHzxKWww)
+![](https://i.postimg.cc/wMhrq60B/Screen-Shot-2022-01-06-at-11-22-30-AM.png)
