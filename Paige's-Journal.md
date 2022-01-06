@@ -8,7 +8,7 @@
 - Splitting a number system into 2 halves, using higher and lower indicators
 - Procedure
 - A chunk of code/set of instructions that can be called anywhere in your program
-- Developing Procedures
+Developing Procedures
 1. Define the function
 2. Implement
 3. Call the function 
