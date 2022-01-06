@@ -16,7 +16,7 @@
 #### Practice AP test 
 ##### what I need to work on
 What Paige Needs to work on
-1.C. Design and evaluate computational solutions for a purpose
+1. C. Design and evaluate computational solutions for a purpose
 1. D. Design and evaluate computational solutions for a purpose
 3. B. Develop programs that incorporate abstractions
 5. B. Investigate computing innovations
