@@ -31,6 +31,7 @@
 * this will require less comparison so that a sequential search
 * variable <—— procedure (arguement1, argument 2)
 * think about what you are going to pass through as an argument and if it needs a variable 
+* for improvement on collegeboard assignments I think I need to focus more on understanding the terms and vocabulary for each parts of code, so that I can apply them to my own code. One thing that was challenging for me with the TT4 this week was that there are so many different programming languages and everything is called a different name which makes it difficult to adjust. 
 ![](https://i.postimg.cc/tJ0Q5vYL/collegeboard1.png)
 ![](https://i.postimg.cc/2Sjp2ZS8/collegeboard2.png)
 ![](https://i.postimg.cc/FRLw7bDG/collegeboard3.png)
