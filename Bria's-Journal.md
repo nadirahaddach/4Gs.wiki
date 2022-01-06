@@ -22,8 +22,11 @@
 * take the first and last number and divide it by 2 to find the middle index in the list. then take the specific element value.
 * from there go higher or lower depending on the element you are trying to find
 * this will require less comparison so that a sequential search
-* variable <—— procedure (arguemsnt1, argument 2)
+* variable <—— procedure (arguement1, argument 2)
 * think about what you are going to pass through as an argument and if it needs a variable 
+![](https://i.postimg.cc/tJ0Q5vYL/collegeboard1.png)
+![](https://i.postimg.cc/2Sjp2ZS8/collegeboard2.png)
+![](https://i.postimg.cc/FRLw7bDG/collegeboard3.png)
 ### TT 4
 * Binary search refers to two
 * Repeat until the selected value is found
