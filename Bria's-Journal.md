@@ -1,3 +1,10 @@
+# TOC
+1. [Week 0](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Journal/_edit#week-0)
+2. [Week 1](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Journal/_edit#week-1)
+3. [Week 2](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Journal/_edit#week-2)
+4. [Week 3](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Journal/_edit#week-3)
+5. [Week 4](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Journal/_edit#week-4)
+
 ## Week 0: 
 ### TPT Collegeboard Notes
 * Ideas: Algorithm that sorts the list from greatest to least
