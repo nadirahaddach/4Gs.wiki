@@ -17,3 +17,19 @@
 ## Week 3:
 
 ## Week 4:
+### TPT Collegeboard Notes
+* binary sort must be in ascending or descending order 
+* take the first and last number and divide it by 2 to find the middle index in the list. then take the specific element value.
+* from there go higher or lower depending on the element you are trying to find
+* this will require less comparison so that a sequential search
+* variable <—— procedure (arguemsnt1, argument 2)
+* think about what you are going to pass through as an argument and if it needs a variable 
+### TT 4
+* Binary search refers to two
+* Repeat until the selected value is found
+* Parameters most likely take input values
+* An example of a procedure in python is the def functions and the render template feature
+* Render template calls the function and the parameters are the file that you include
+
+
+
