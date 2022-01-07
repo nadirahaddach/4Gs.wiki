@@ -1,5 +1,5 @@
 ## Week 4:
-###TPT CB Quiz Results
+### TPT CB Quiz Results
 3.11 Binary Search
 ![](https://i.postimg.cc/MZLScPzb/Screen-Shot-2022-01-07-at-11-33-05-AM.png)
 3.12 Calling Procedures
