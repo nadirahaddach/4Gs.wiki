@@ -27,3 +27,5 @@ What Paige Needs to work on
 - The first number displayed is 10 then 10 is also returned. Thus causing it to be returned again. 
 ![](https://i.postimg.cc/NFm0Qr3r/Screen-Shot-2022-01-06-at-11-28-35-AM.png)
 ![](https://i.postimg.cc/xCkCFZg5/Screen-Shot-2022-01-06-at-11-28-41-AM.png)
+## Week 5: 
+![](https://i.postimg.cc/NM3dDgxR/Screen-Shot-2022-01-11-at-11-43-33-AM.png)
