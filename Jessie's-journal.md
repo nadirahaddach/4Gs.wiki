@@ -5,7 +5,7 @@
 4. [Week 4]()
 
 ## Week 1:
-###TPT Collegeboard Quiz Notes
+### TPT Collegeboard Quiz Notes
 CB Topic 1.1 & 1.2 Quiz Results and Corrections
 1.2 Program Function and Purpose Quiz Corrections
 Q1) Consider the following code segment.
