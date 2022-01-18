@@ -13,3 +13,7 @@ Which of the following best describes the behavior of the code segment?
 * Correct answer: The code segment displays the value of 2 (5^3) by initializing result to 2 and then multiplying result by 3 a total of five times.
 * D is correct because the code segment initializes result to 2, then repeatedly multiplies result by 5 inside a loop. The loop iterates three times, so result is assigned the value of 2 (5^3).
 
+Q6) A student is creating an application that allows customers to order food for delivery from a local restaurant. Which of the following is LEAST likely to be an inputs provided by a customer using the application?
+* Correct answer: The cost of a food item currently available for order.
+* B is correct because while the cost of a food item available for order is needed, this information is provided by the restaurant, not by the customer.
+
