@@ -5,7 +5,7 @@
 ### Metadata - N
 ### Computer Network, Parallel/Distributed computing - N
 ### Protocol, TCP/IP, HTTP, GET, POST - P
-![https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png]
+! [https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png]
 ### Library, Dependencies, Import - P
 ### Web API, REST, FETCH, Async, Request, Response - P
 ![](https://i.postimg.cc/vZV8wfhF/Screen-Shot-2022-01-18-at-12-17-53-PM.png)
