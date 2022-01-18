@@ -7,6 +7,8 @@
 ### Protocol, TCP/IP, HTTP, GET, POST - P
 ### Library, Dependencies, Import - P
 ### Web API, REST, FETCH, Async, Request, Response - P
+![](https://i.postimg.cc/vZV8wfhF/Screen-Shot-2022-01-18-at-12-17-53-PM.png)
+![](https://i.postimg.cc/4NKspVr7/Screen-Shot-2022-01-18-at-12-18-27-PM.png)
 ### Blueprints - P
 ### MVC - B
 ### Code Sequence, Procedures/Functions, Procedural Abstraction - B
