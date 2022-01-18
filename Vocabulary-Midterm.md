@@ -1,15 +1,15 @@
 ## Vocab:
-* Binary/Hexadecimal, Bit, Nibble, Byte
-* Data, Data Abstraction
-* Lossless/Lossy Compression
-* Metadata
-* Computer Network, Parallel/Distributed computing
-* Protocol, TCP/IP, HTTP, GET, POST
-* Library, Dependencies, Import
-* Web API, REST, FETCH, Async, Request, Response
-* Blueprints
-* MVC
-* Code Sequence, Procedures/Functions, Procedural Abstraction
-* OOP, Class, Attribute, Method, Object
-* CRUD
-* Sort, Search-Linear/Binary
+* Binary/Hexadecimal, Bit, Nibble, Byte - N
+* Data, Data Abstraction - N
+* Lossless/Lossy Compression - N
+* Metadata - N
+* Computer Network, Parallel/Distributed computing - N
+* Protocol, TCP/IP, HTTP, GET, POST - P
+* Library, Dependencies, Import - P
+* Web API, REST, FETCH, Async, Request, Response - P
+* Blueprints - P
+* MVC - B
+* Code Sequence, Procedures/Functions, Procedural Abstraction - B
+* OOP, Class, Attribute, Method, Object - B
+* CRUD - B
+* Sort, Search-Linear/Binary - B
