@@ -6,7 +6,7 @@
 ### Computer Network, Parallel/Distributed computing - N
 ### Protocol, TCP/IP, HTTP, GET, POST - P
 ![](https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png)
-## The picture above is an example of a protocol our group 
+#### The picture above is an example of a protocol our group 
 ### Library, Dependencies, Import - P
 ### Web API, REST, FETCH, Async, Request, Response - P
 ![](https://i.postimg.cc/vZV8wfhF/Screen-Shot-2022-01-18-at-12-17-53-PM.png)
