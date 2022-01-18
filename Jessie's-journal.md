@@ -3,6 +3,8 @@
 2. [Week 2]()
 3. [Week 3]()
 4. [Week 4]()
+5. [Week 5]()
+6. [Week 6]()
 
 ## Week 1:
 ### TPT Collegeboard Quiz Results and Corrections
@@ -17,3 +19,13 @@ Q6) A student is creating an application that allows customers to order food for
 * Correct answer: The cost of a food item currently available for order.
 * B is correct because while the cost of a food item available for order is needed, this information is provided by the restaurant, not by the customer.
 
+## Week 2:
+
+## Week 3:
+
+## Week 4:
+
+## Week 5:
+
+## Week 6:
+### MC Vocabularies Definitions
