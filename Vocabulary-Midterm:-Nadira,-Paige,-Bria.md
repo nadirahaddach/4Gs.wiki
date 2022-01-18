@@ -10,6 +10,7 @@
 ### Blueprints - P
 ### MVC - B
 ### Code Sequence, Procedures/Functions, Procedural Abstraction - B
+![](https://i.postimg.cc/Wbdf5npV/Screenshot-2022-01-18-121019.png)
 ### OOP, Class, Attribute, Method, Object - B
 ### CRUD - B
 ### Sort, Search-Linear/Binary - B
