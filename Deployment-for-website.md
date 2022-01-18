@@ -14,8 +14,8 @@ Outline for deployment
 Deployment manager tangibles for week 3
 Update procedure: <link to deployment guid that contains procedure for someone to make an update to deployment>
 * cd ~/4Gs
-* source homesite/bin/activate
 * sudo systemctl start homesite.service
+* source homesite/bin/activate
 * git pull
 
 Nginx config: 
