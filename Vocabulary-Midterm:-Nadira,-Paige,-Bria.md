@@ -11,7 +11,7 @@
 ### Web API, REST, FETCH, Async, Request, Response - P
 ![](https://i.postimg.cc/vZV8wfhF/Screen-Shot-2022-01-18-at-12-17-53-PM.png)
 ![](https://i.postimg.cc/4NKspVr7/Screen-Shot-2022-01-18-at-12-18-27-PM.png)
-#### Web API: This calls data from an outside source to be used in code. It is able to take information from a data base then transport it back to be used for data. For example the screen shots above shows a population API I created. 
+#### Web API: This calls data from an outside source to be used in code. It is able to take information from a database then transport it back to be used for data. For example, the screenshots above show a population API I created. I searched rapid API to find the one I wanted to use. Then I made a place where the information can be taken from then displayed. 
 ### Blueprints - P
 ### MVC - B
 ### Code Sequence, Procedures/Functions, Procedural Abstraction - B
