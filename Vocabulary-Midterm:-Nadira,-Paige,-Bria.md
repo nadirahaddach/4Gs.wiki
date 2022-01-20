@@ -59,24 +59,24 @@ The picture above is an example of a protocol, it is a list of policies that eac
 
 ***
  
-### TCP/IP:
+#### TCP/IP:
 Transmission Control Protocol/Internet Protocol specifies how devices exchange data and communicate. TCP defines how applications can create communication channels and how messages are broken down and transmitted to another device. IP addresses the route making sure it goes to the correct place. 
 
 
 ***
 
-### HTTP: 
+#### HTTP: 
 Hypertext Transfer Protocol is a communication server that gives users a way to interact with web resources. It is usually used between a client communicating to a server. HTTP is the language two computers use to communicate with each other. It helps communicate between two computers what needs to be displayed. It helps with websites, images, and pretty much everything you can google. 
 
 
 ***
 
-### GET:
+#### GET:
 These are GET request. For code is simply GET then the name of the document you are requesting. For example, when you are on a computer and trying to log into a website, your computer sends a GET request to the server of that website. Then the server sends back the code to display the website on your computer. 
 
 ***
 
-### POST:
+#### POST:
 This is a HTTP POST request, these contain data. This is used when a user inputs information into a website. This information is sent to the server as a POST request where the information is then taken and used as needed. These are used for search bars, log ins, and anything that a user inputs information. 
 
 
