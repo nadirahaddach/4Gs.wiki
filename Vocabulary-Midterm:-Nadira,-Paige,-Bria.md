@@ -124,6 +124,8 @@ Blueprints allow coders to make their data more organized in the python files. T
 ### MVC - B
 MVC stands are Model, View, Control and represent the process of accessing data from a database to a user interface. 
 Model: The database in defined with a table and that's where the CRUD (create, read, update, delete) operations are built in functions. The model basically handles all the logic behind the database. In the example of the SQL database from class, the data is defined in the model.py using a class. 
+View: This is the user interface where the data is made accessible to the user and that the user can interact with. An example of this from the SQL database is the Javascript fetch function and the search.html page here the data is accessed. In this the data is modified to fit the search page.
+Control: The control serves as a connection between the model and view and depends on both. It 
 ### Code Sequence, Procedures/Functions, Procedural Abstraction - B
 ![](https://i.postimg.cc/Wbdf5npV/Screenshot-2022-01-18-121019.png)
 ### OOP, Class, Attribute, Method, Object - B
