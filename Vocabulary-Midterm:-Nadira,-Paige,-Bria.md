@@ -107,7 +107,7 @@ This calls data from an outside source to be used in code. It is able to take in
 **Async:**
 Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
 
-**Request: **
+**Request:**
 Request is usually sent to another computer or server from one device. It is a type of communication between computers. The computer requests something like data and in turn, the response is that data. 
 
 **Response:** When a request is communicated from another computer there is a response that happens and returns the data to the original computer. 
