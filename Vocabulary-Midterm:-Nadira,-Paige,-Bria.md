@@ -16,7 +16,7 @@
 
 ### Data, Data Abstraction 
 
-**Data:**
+**Data:** Information processed by a computer.
 
 **Data Abstraction:** Reduces complexity of code, getting rid of anything unnecessary and helps understanding.
 
@@ -41,7 +41,7 @@
 
 ### Computer Network, Parallel/Distributed Computing
 
-**Computer Network:**
+**Computer Network:** A set of interconnected computers who can transfer data among themselves. 
 
 **Parallel Computing:** Breaking a task into smaller pieces and using multiple processors/computers all working on the task.
 
