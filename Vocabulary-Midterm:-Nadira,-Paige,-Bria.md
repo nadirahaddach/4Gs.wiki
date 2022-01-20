@@ -4,9 +4,13 @@
 **Binary:** A 2 digit system used to represent data.
 
 **Hexadecimal:** A system made up of 0-9 and A-F characters used to represent data.
+
 **Bit:** A unit of data made up of binary numbers.
+
 **Nibble:** A half of a byte.
+
 **Byte:** A 8 bit set of data.
+
 
 ### Data, Data Abstraction - N
 **Data:**
