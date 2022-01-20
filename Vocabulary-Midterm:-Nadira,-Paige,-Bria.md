@@ -74,7 +74,7 @@ This is a HTTP POST request, these contain data. This is used when a user inputs
 ### Library, Dependencies, Import
 
 **Library:**
-Collection of prewritten code. 
+Collection of prewritten code and definitions
 
 **Dependencies:**
 Is when you get a library from another place. 
@@ -84,7 +84,7 @@ How you get a dependency. So what you type in order to get dependencies.
 
 **Example:**
 ![](https://i.postimg.cc/3rCGRSZ7/Screenshot-2022-01-20-101218.png)
-This is a game created to allow users to guess a random number. Takes from random.radiant and gets a random number. 
+This is a game created to allow users to guess a random number. Takes from random.radiant which is a Python Library. Dependencies. 
 
 ***
 
