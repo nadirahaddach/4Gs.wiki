@@ -50,33 +50,22 @@
 
 ***
 
-### Protocol, TCP/IP, HTTP, GET, POST - P
+### Protocol, TCP/IP, HTTP, GET, POST
 ![](https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png)
 
 **Protocol:**
 The picture above is an example of a protocol, it is a list of policies that each group member must follow. This allows the group to stay organized. Keeping our group working under the same conditions allows for fewer issues to occur. For example, it was important for us to make a protocol for the deployment of the website. Setting a time to freeze commits made sure the website would be up to date and ready for review.
-
-
-***
  
-#### TCP/IP:
+**TCP/IP:**
 Transmission Control Protocol/Internet Protocol specifies how devices exchange data and communicate. TCP defines how applications can create communication channels and how messages are broken down and transmitted to another device. IP addresses the route making sure it goes to the correct place. 
 
-
-***
-
-#### HTTP: 
+**HTTP:** 
 Hypertext Transfer Protocol is a communication server that gives users a way to interact with web resources. It is usually used between a client communicating to a server. HTTP is the language two computers use to communicate with each other. It helps communicate between two computers what needs to be displayed. It helps with websites, images, and pretty much everything you can google. 
 
-
-***
-
-#### GET:
+**GET:**
 These are GET request. For code is simply GET then the name of the document you are requesting. For example, when you are on a computer and trying to log into a website, your computer sends a GET request to the server of that website. Then the server sends back the code to display the website on your computer. 
 
-***
-
-#### POST:
+**POST:**
 This is a HTTP POST request, these contain data. This is used when a user inputs information into a website. This information is sent to the server as a POST request where the information is then taken and used as needed. These are used for search bars, log ins, and anything that a user inputs information. 
 
 
@@ -105,14 +94,11 @@ This calls data from an outside source to be used in code. It is able to take in
 **REST:**
 Structure for APIs so that they are all formatted the same. Architectural style. 
 
-**FETCH:**
-Gets information from a webpage using HTTP and gives it to the computer. 
+**FETCH:** Gets information from a webpage using HTTP and gives it to the computer. 
 
-**Async:**
-Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
+**Async:** Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
 
-**Request:**
-Request is usually sent to another computer or server from one device. It is a type of communication between computers. The computer requests something like data and in turn, the response is that data. 
+**Request:** Request is usually sent to another computer or server from one device. It is a type of communication between computers. The computer requests something like data and in turn, the response is that data. 
 
 **Response:** When a request is communicated from another computer there is a response that happens and returns the data to the original computer. 
 
@@ -125,20 +111,31 @@ Blueprints allow coders to make their data more organized in the python files. T
 
 ***
 
-### MVC - B
+### MVC
 MVC stands are Model, View, Control and represent the process of accessing data from a database to a user interface. 
-Model: The database in defined with a table and that's where the CRUD (create, read, update, delete) operations are built in functions. The model basically handles all the logic behind the database. In the example of the SQL database from class, the data is defined in the model.py using a class. 
-View: This is the user interface where the data is made accessible to the user and that the user can interact with. An example of this from the SQL database is the Javascript fetch function and the search.html page here the data is accessed. In this the data is modified to fit the search page.
-Control: The control serves as a connection between the model and view and depends on both. It basically handles all the updates from the view to the model and vice versa.
+
+**Model:** The database in defined with a table and that's where the CRUD (create, read, update, delete) operations are built in functions. The model basically handles all the logic behind the database. In the example of the SQL database from class, the data is defined in the model.py using a class. 
+
+**View:** This is the user interface where the data is made accessible to the user and that the user can interact with. An example of this from the SQL database is the Javascript fetch function and the search.html page here the data is accessed. In this the data is modified to fit the search page.
+
+**Control:** The control serves as a connection between the model and view and depends on both. It basically handles all the updates from the view to the model and vice versa.
+
+
 ***
-### Code Sequence, Procedures/Functions, Procedural Abstraction - B
-Code Sequence: The order in which the code is executed in a program or algorithm.
-Procedures/Functions: A group of programming instructions that perform a specific task.
-Procedural Abstractions: When you use procedures that have general variables and that can be adapted to your code specifically. Usually you don't have to know how the procedure works if you are using one from another source.
+
+### Code Sequence, Procedures/Functions, Procedural Abstraction
+**Code Sequence:** The order in which the code is executed in a program or algorithm.
+
+**Procedures/Functions:** A group of programming instructions that perform a specific task.
+
+**Procedural Abstractions:** When you use procedures that have general variables and that can be adapted to your code specifically. Usually you don't have to know how the procedure works if you are using one from another source.
 
 ![](https://i.postimg.cc/Wbdf5npV/Screenshot-2022-01-18-121019.png)
+
+
 ***
-### OOP, Class, Attribute, Method, Object - B
+
+### OOP, Class, Attribute, Method, Object
 **OOP:** Object Oriented Programming is a programming pattern that relies on the concept of classes and objects.
 
 **Class:** A class is an abstract data structure with different attributes.
@@ -149,11 +146,16 @@ Procedural Abstractions: When you use procedures that have general variables and
 
 **Object:** Objects are instances of classes created with specific data.
 
+
 ***
+
 ### CRUD - B
 CRUD stands for Create, Read, Update, and Delete. These words describe the basic functions of a database that a user can do. An example of this is seen in the SQL database in our code in which users are able to do CRUD operations on their information located in a table.
+
+
 ***
-### Sort, Search-Linear/Binary - B
+
+### Sort, Search-Linear/Binary
 **Sort:** This is when data is organized in a specific order.
 
 **Linear Search:** This is when an algorithm goes through every item in a list sequentially to find the item that it is looking for. 
