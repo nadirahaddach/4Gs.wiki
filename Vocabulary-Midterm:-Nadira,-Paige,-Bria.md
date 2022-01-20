@@ -1,5 +1,6 @@
 ## Vocab:
-### Binary/Hexadecimal, Bit, Nibble, Byte - N
+### Binary/Hexadecimal, Bit, Nibble, Byte - 
+Binary and Hexadecimal
 ### Data, Data Abstraction - N
 ### Lossless/Lossy Compression - N
 ### Metadata - N
