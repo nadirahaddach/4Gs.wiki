@@ -14,9 +14,14 @@
 
 ***
 
-### Data, Data Abstraction - N
+### Data, Data Abstraction 
+
 **Data:**
-**Data Abstraction:**
+
+**Data Abstraction:** Reduces complexity of code, getting rid of anything unnecessary and helps understanding.
+
+
+***
 
 ### Lossless/Lossy Compression - N
 
