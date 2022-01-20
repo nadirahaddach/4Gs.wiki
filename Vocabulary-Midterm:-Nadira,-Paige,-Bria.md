@@ -23,11 +23,32 @@
 
 ***
 
-### Lossless/Lossy Compression - N
+### Lossless/Lossy Compression
 
-### Metadata - N
+**Lossless Compression:** Compressing data by reducing the number of bits stored, still guarantees everything in the data can be recovered precisely as the original. 
 
-### Computer Network, Parallel/Distributed computing - N
+**Lossy Compression:** Compressing data by reducing the number of bits stored but does not guarantee complete recovery, only the most important details. 
+
+
+***
+
+### Metadata
+
+**Metadata:** Data about data, background information about data.
+
+
+***
+
+### Computer Network, Parallel/Distributed Computing
+
+**Computer Network:**
+
+**Parallel Computing:** Breaking a task into smaller pieces and using multiple processors/computers all working on the task.
+
+**Distributed Computing:** Multiple computers all running on one system.
+
+
+***
 
 ### Protocol, TCP/IP, HTTP, GET, POST - P
 ![](https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png)
