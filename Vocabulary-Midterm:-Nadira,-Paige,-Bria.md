@@ -53,7 +53,7 @@
 ### Protocol, TCP/IP, HTTP, GET, POST - P
 ![](https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png)
 
-**Protocol: **
+**Protocol:**
 The picture above is an example of a protocol, it is a list of policies that each group member must follow. This allows the group to stay organized. Keeping our group working under the same conditions allows for fewer issues to occur. For example, it was important for us to make a protocol for the deployment of the website. Setting a time to freeze commits made sure the website would be up to date and ready for review.
 
 
@@ -96,14 +96,31 @@ This is a HTTP POST request, these contain data. This is used when a user inputs
 ### Web API, REST, FETCH, Async, Request, Response
 ![](https://i.postimg.cc/vZV8wfhF/Screen-Shot-2022-01-18-at-12-17-53-PM.png)
 ![](https://i.postimg.cc/4NKspVr7/Screen-Shot-2022-01-18-at-12-18-27-PM.png)
-#### Web API: This calls data from an outside source to be used in code. It is able to take information from a database then transport it back to be used for data. For example, the screenshots above show a population API I created. I searched rapid API to find the one I wanted to use. Then I made a place where the information can be taken from then displayed. 
-#### REST:
-#### FETCH:
-#### Async: Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
-#### Request: Request is usually sent to another computer or server from one device. It is a type of communication between computers. The computer requests something like data and in turn, the response is that data. 
-#### Response: When a request is communicated from another computer there is a response that happens and returns the data to the original computer. 
+
+**Web API:** 
+This calls data from an outside source to be used in code. It is able to take information from a database then transport it back to be used for data. For example, the screenshots above show a population API I created. I searched rapid API to find the one I wanted to use. Then I made a place where the information can be taken from then displayed. 
+
+**REST:**
+
+**FETCH:**
+
+**Async:**
+Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
+
+**Request: **
+Request is usually sent to another computer or server from one device. It is a type of communication between computers. The computer requests something like data and in turn, the response is that data. 
+
+**Response:** When a request is communicated from another computer there is a response that happens and returns the data to the original computer. 
+
+
+***
+
 ### Blueprints - P
-#### Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. 
+Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. 
+
+
+***
+
 ### MVC - B
 ### Code Sequence, Procedures/Functions, Procedural Abstraction - B
 ![](https://i.postimg.cc/Wbdf5npV/Screenshot-2022-01-18-121019.png)
