@@ -13,6 +13,7 @@
 ![](https://i.postimg.cc/4NKspVr7/Screen-Shot-2022-01-18-at-12-18-27-PM.png)
 #### Web API: This calls data from an outside source to be used in code. It is able to take information from a database then transport it back to be used for data. For example, the screenshots above show a population API I created. I searched rapid API to find the one I wanted to use. Then I made a place where the information can be taken from then displayed. 
 ### Blueprints - P
+#### Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. 
 ### MVC - B
 ### Code Sequence, Procedures/Functions, Procedural Abstraction - B
 ![](https://i.postimg.cc/Wbdf5npV/Screenshot-2022-01-18-121019.png)
