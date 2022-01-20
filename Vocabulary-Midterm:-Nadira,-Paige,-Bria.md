@@ -110,7 +110,7 @@ Structure for APIs so that they are all formatted the same. Architectural style.
 ***
 
 ### Blueprints
-Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. 
+Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. Blueprint helps organize your files in crub. It helps with organization so that we can put the files in here and not in main.py. 
 ![](https://i.postimg.cc/dtp8C7gj/Screenshot-2022-01-20-100350.png)
 
 ***
