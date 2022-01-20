@@ -12,18 +12,18 @@
 #### GET:
 #### POST
 ### Library, Dependencies, Import - P
-#### Library
-#### Dependencies
-#### Import
+#### Library:
+#### Dependencies:
+#### Import:
 ### Web API, REST, FETCH, Async, Request, Response - P
 ![](https://i.postimg.cc/vZV8wfhF/Screen-Shot-2022-01-18-at-12-17-53-PM.png)
 ![](https://i.postimg.cc/4NKspVr7/Screen-Shot-2022-01-18-at-12-18-27-PM.png)
 #### Web API: This calls data from an outside source to be used in code. It is able to take information from a database then transport it back to be used for data. For example, the screenshots above show a population API I created. I searched rapid API to find the one I wanted to use. Then I made a place where the information can be taken from then displayed. 
-#### REST
-#### FETCH
-#### Async
-#### Request
-#### Response
+#### REST:
+#### FETCH:
+#### Async:
+#### Request:
+#### Response:
 ### Blueprints - P
 #### Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. 
 ### MVC - B
