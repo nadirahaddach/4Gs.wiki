@@ -12,6 +12,8 @@
 **Byte:** A 8 bit set of data.
 
 
+***
+
 ### Data, Data Abstraction - N
 **Data:**
 **Data Abstraction:**
