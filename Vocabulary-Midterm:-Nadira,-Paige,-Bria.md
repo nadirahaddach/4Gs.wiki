@@ -125,10 +125,21 @@ Blueprints allow coders to make their data more organized in the python files. T
 MVC stands are Model, View, Control and represent the process of accessing data from a database to a user interface. 
 Model: The database in defined with a table and that's where the CRUD (create, read, update, delete) operations are built in functions. The model basically handles all the logic behind the database. In the example of the SQL database from class, the data is defined in the model.py using a class. 
 View: This is the user interface where the data is made accessible to the user and that the user can interact with. An example of this from the SQL database is the Javascript fetch function and the search.html page here the data is accessed. In this the data is modified to fit the search page.
-Control: The control serves as a connection between the model and view and depends on both. It 
+Control: The control serves as a connection between the model and view and depends on both. It basically handles all the updates from the view to the model and vice versa.
 ### Code Sequence, Procedures/Functions, Procedural Abstraction - B
+Code Sequence: The order in which the code is executed in a program or algorithm.
+Procedures/Functions: A group of programming instructions that perform a specific task.
+Procedural Abstractions: When you use procedures that have general variables and that can be adapted to your code specifically. Usually you don't have to know how the procedure works if you are using one from another source.
 ![](https://i.postimg.cc/Wbdf5npV/Screenshot-2022-01-18-121019.png)
 ### OOP, Class, Attribute, Method, Object - B
+OOP: Object Oriented Programming is a programming pattern that relies on the concept of classes and objects.
+Class: A class is an abstract data structure with different attributes.
+Attribute: Attributes are data stored inside a class or instance.
+Method: Methods are the functions that are stored in a class.
+Object: Objects are instances of classes created with specific data.
 ### CRUD - B
 CRUD stands for Create, Read, Update, and Delete. These words describe the basic functions of a database that a user can do. An example of this is seen in the SQL database in our code in which users are able to do CRUD operations on their information located in a table.
 ### Sort, Search-Linear/Binary - B
+Sort: This is when data is organized in a specific order.
+Linear Search: This is when an algorithm goes through every item in a list sequentially to find the item that it is looking for. 
+Binary Search: This is when an algorithm searches through an organized list (ie. alphabetical or numerical order) to look for an item by looking at the middle item and moving higher or lower.
