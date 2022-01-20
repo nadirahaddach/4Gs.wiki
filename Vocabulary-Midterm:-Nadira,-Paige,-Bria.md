@@ -7,7 +7,7 @@
 ### Protocol, TCP/IP, HTTP, GET, POST - P
 ![](https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png)
 #### Protocol: The picture above is an example of a protocol, it is a list of policies that each group member must follow. This allows the group to stay organized. Keeping our group working under the same conditions allows for fewer issues to occur. For example, it was important for us to make a protocol for the deployment of the website. Setting a time to freeze commits made sure the website would be up to date and ready for review. 
-#### TCP/IP: Transmission Control Protocol/Internet Protocol
+#### TCP/IP: Transmission Control Protocol/Internet Protocol specifies how devices exchange data and communicate. TCP defines how applications can create communication channels and how messages are broken down and transmitted to another device. IP addresses the route making sure it goes to the correct place. 
 #### HTTP: Hypertext Transfer Protocol is a communication server that gives users a way to interact with web resources. It is usually used between a client communicating to a server. HTTP is the language two computers use to communicate with each other. It helps communicate between two computers what needs to be displayed. It helps with websites, images, and pretty much everything you can google. 
 #### GET: These are GET request. For code is simply GET then the name of the document you are requesting. For example, when you are on a computer and trying to log into a website, your computer sends a GET request to the server of that website. Then the server sends back the code to display the website on your computer. 
 #### POST: This is a HTTP POST request, these contain data. This is used when a user inputs information into a website. This information is sent to the server as a POST request where the information is then taken and used as needed. These are used for search bars, log ins, and anything that a user inputs information. 
@@ -21,9 +21,9 @@
 #### Web API: This calls data from an outside source to be used in code. It is able to take information from a database then transport it back to be used for data. For example, the screenshots above show a population API I created. I searched rapid API to find the one I wanted to use. Then I made a place where the information can be taken from then displayed. 
 #### REST:
 #### FETCH:
-#### Async:
-#### Request:
-#### Response:
+#### Async: Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
+#### Request: Request is usually sent to another computer or server from one device. It is a type of communication between computers. The computer requests something like data and in turn, the response is that data. 
+#### Response: When a request is communicated from another computer there is a response that happens and returns the data to the original computer. 
 ### Blueprints - P
 #### Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. 
 ### MVC - B
