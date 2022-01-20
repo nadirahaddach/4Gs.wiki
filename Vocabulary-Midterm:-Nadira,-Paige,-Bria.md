@@ -106,7 +106,7 @@ This calls data from an outside source to be used in code. It is able to take in
 Structure for APIs so that they are all formatted the same. Architectural style. 
 
 **FETCH:**
-
+Gets information from a webpage using HTTP and gives it to the computer. 
 
 **Async:**
 Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
