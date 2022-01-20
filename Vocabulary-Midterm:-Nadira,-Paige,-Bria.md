@@ -85,11 +85,13 @@ This is a HTTP POST request, these contain data. This is used when a user inputs
 ### Library, Dependencies, Import
 
 **Library:**
+Collection of prewritten code. 
 
 **Dependencies:**
+Is when you get a library from another place. 
 
 **Import:**
-
+How you get a dependency. SO what you type in order to get a dependencies. 
 
 ***
 
@@ -101,8 +103,10 @@ This is a HTTP POST request, these contain data. This is used when a user inputs
 This calls data from an outside source to be used in code. It is able to take information from a database then transport it back to be used for data. For example, the screenshots above show a population API I created. I searched rapid API to find the one I wanted to use. Then I made a place where the information can be taken from then displayed. 
 
 **REST:**
+Structure for APIs so that they are all formatted the same. Architectural style. 
 
 **FETCH:**
+
 
 **Async:**
 Async is when the process is running separately. Instead of the process going through steps and waiting to run, it runs automatically without waiting for the above steps to be completed. It can also help run the page faster because it runs part of the code individually while the rest of it is loading. 
