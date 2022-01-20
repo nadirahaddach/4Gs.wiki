@@ -1,10 +1,21 @@
 ## Vocab:
 ### Binary/Hexadecimal, Bit, Nibble, Byte - 
-Binary and Hexadecimal
+**Binary:** A 2 digit system used to represent data.
+**Hexadecimal:** A system made up of 0-9 and A-F characters used to represent data.
+**Bit:** A unit of data made up of binary numbers.
+**Nibble:** A half of a byte.
+**Byte:** A 8 bit set of data.
+
 ### Data, Data Abstraction - N
+**Data:**
+**Data Abstraction:**
+
 ### Lossless/Lossy Compression - N
+
 ### Metadata - N
+
 ### Computer Network, Parallel/Distributed computing - N
+
 ### Protocol, TCP/IP, HTTP, GET, POST - P
 ![](https://i.postimg.cc/Hnk56BQC/Screen-Shot-2022-01-18-at-12-28-35-PM.png)
 #### Protocol: The picture above is an example of a protocol, it is a list of policies that each group member must follow. This allows the group to stay organized. Keeping our group working under the same conditions allows for fewer issues to occur. For example, it was important for us to make a protocol for the deployment of the website. Setting a time to freeze commits made sure the website would be up to date and ready for review. 
