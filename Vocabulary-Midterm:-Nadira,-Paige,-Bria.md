@@ -105,7 +105,7 @@ Structure for APIs so that they are all formatted the same. Architectural style.
 
 ***
 
-### Blueprints - P
+### Blueprints
 Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. 
 
 
@@ -149,7 +149,7 @@ MVC stands are Model, View, Control and represent the process of accessing data 
 
 ***
 
-### CRUD - B
+### CRUD
 CRUD stands for Create, Read, Update, and Delete. These words describe the basic functions of a database that a user can do. An example of this is seen in the SQL database in our code in which users are able to do CRUD operations on their information located in a table.
 
 
