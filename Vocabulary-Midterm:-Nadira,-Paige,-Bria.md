@@ -155,7 +155,7 @@ MVC stands are Model, View, Control and represent the process of accessing data 
 
 ### CRUD
 CRUD stands for Create, Read, Update, and Delete. These words describe the basic functions of a database that a user can do. An example of this is seen in the SQL database in our code in which users are able to do CRUD operations on their information located in a table.
-
+![](https://i.postimg.cc/h49YGBwj/Screenshot-2022-01-20-101924.png)
 
 ***
 
