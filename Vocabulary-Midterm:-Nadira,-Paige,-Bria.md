@@ -80,7 +80,11 @@ Collection of prewritten code.
 Is when you get a library from another place. 
 
 **Import:**
-How you get a dependency. SO what you type in order to get a dependencies. 
+How you get a dependency. So what you type in order to get dependencies. 
+
+**Example:**
+![](https://i.postimg.cc/3rCGRSZ7/Screenshot-2022-01-20-101218.png)
+This is a game created to allow users to guess a random number. Takes from random.radiant and gets a random number. 
 
 ***
 
@@ -107,7 +111,7 @@ Structure for APIs so that they are all formatted the same. Architectural style.
 
 ### Blueprints
 Blueprints allow coders to make their data more organized in the python files. These allow coders to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. 
-
+![](https://i.postimg.cc/dtp8C7gj/Screenshot-2022-01-20-100350.png)
 
 ***
 
