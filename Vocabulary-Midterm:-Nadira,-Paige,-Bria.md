@@ -10,7 +10,7 @@
 **Nibble:** A half of a byte.
 
 **Byte:** A 8 bit set of data.
-
+![](https://www.oreilly.com/library/view/ccentccna-icnd1-100-105/9781788621434/assets/efe86350-3634-427b-b62c-399cf3b624b0.jpg)
 
 ***
 
