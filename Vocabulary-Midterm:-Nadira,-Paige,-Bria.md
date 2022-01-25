@@ -149,6 +149,7 @@ MVC stands are Model, View, Control and represent the process of accessing data 
 **Method:** Methods are the functions that are stored in a class.
 
 **Object:** Objects are instances of classes created with specific data.
+[https://github.com/nadirahaddach/4Gs/blob/main/crud/app_crud.py](https://github.com/nadirahaddach/4Gs/blob/main/crud/app_crud.py)
 
 
 ***
