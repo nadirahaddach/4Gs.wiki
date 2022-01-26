@@ -53,8 +53,12 @@
 **HTTP** Stands for hypertext transfer protocol. HTTP is used to send and receive documents in HTML and other files/data on the internet. 
 
 **GET and POST** two different HTTP methods. 
+
 * GET requests data from a specific resource in a pair of names and values. 
+
 * POST sends data to a server to either update or create a resource. It is in the request part of the HTTP request.
+
+![](https://i.postimg.cc/qMr7ZwvG/Screen-Shot-2022-01-26-at-1-10-54-AM.png)
 
 ### Library, Dependencies, Import
 
