@@ -101,7 +101,7 @@
 
 ### Blueprints
 
-**Blueprints** Alow coders to make their data more organized in the python files which allows them to make flask routes outside of their main.py. It is registered in main.py when the structure is created in a python file. Blueprint helps organize your files in crub. It helps with organization so that we can put the files in here and not in main.py. 
+**Blueprints** Allow coders to make their data more organized in the python files which allows them to make flask routes outside of their main.py. Blueprint helps organize your files in crub. It helps with organization so that we can put the files in here and not in main.py. 
 ![](https://i.postimg.cc/h4J0D9Tx/Screen-Shot-2022-01-26-at-1-47-16-AM.png)
 
 ### MVC
