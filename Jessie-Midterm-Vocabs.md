@@ -1,5 +1,5 @@
 | Term | Definition | Example |
-| ---- | ---------- | ------- |
+| ---- | ---------- | ----------- |
 | Binary/Hexadecimal, Bit, Nibble, Byte | The binary system is the way computers count by using 0’s and 1’s. This is also known as base 2. Hexadecimal represents numbers up to 16, and is also known as base 16. A bit is the smallest unit of data in the computer and consists of a single binary value. A nibble is represented by four binary digits, or half a byte. A byte is represented by eight binary digits.![]() | [The HotelHunter page uses binary by sending a value (0 or 1) whether the info section has been expanded or not]() |
 | Data, Data Abstraction | Data is information that computers use in order to run programs. Data abstraction is the separation between the external interface of objects (how the data is presented) and the internal data manipulation (how the data is used) | [The code that builds the data needed for a program]() [The program that handles the data]() |
 | Lossless, lossy compression | Lossless compression is used to keep everything in order because it is reversible. It is used for any text files or spreadsheets that need to be kept accurate. Lossy compression is not reversible because not everything is completely accurate. This is used for audio files, images, and videos. | ![](https://ibb.co/kJzvVCd) |
