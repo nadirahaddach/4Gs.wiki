@@ -96,6 +96,9 @@
 
 **Response** answers and replies to the request by providing the data, service, or action.
 
+![](https://i.postimg.cc/VkkmxL07/Screen-Shot-2022-01-26-at-1-31-37-AM.png)
+* The API's results from the code would be a response to the import request.
+
 ### Blueprints
 
 **Blueprints** a final product that comes from the blueprinting process. It serves to create a plan or schedule before actually executing a function
