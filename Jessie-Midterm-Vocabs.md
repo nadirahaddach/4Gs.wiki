@@ -115,7 +115,8 @@
 
 **Procedure/function** a section of a program that can perform a specific task. 
 
-**Procedural abstraction** when we write the procedures, we know what a procedure does, but we have no knowledge of how it does.
+**Procedural abstraction** procedures that have general variables and that can be adapted to your code specifically. Most times you don't have to know how the procedure works if you are using one from another source.
+
 
 ![](https://i.postimg.cc/SKj1fv1s/Screen-Shot-2022-01-26-at-2-18-08-AM.png)
 * Mini Lab that uses procedure and function
