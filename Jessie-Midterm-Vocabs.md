@@ -34,6 +34,9 @@
 
 **Data abstraction** the separation between the external interface of objects (how the data is presented) and the internal data manipulation (how the data is used)
 
+![](https://i.postimg.cc/Pq03Q2kW/Screen-Shot-2022-01-26-at-1-28-02-AM.png)
+* println function in java
+
 ### Lossless, lossy compression
 
 **Lossless compression** used to keep everything in order because it is reversible. It is used for any text files or spreadsheets that need to be kept accurate. 
