@@ -117,7 +117,7 @@
 
 **Procedural abstraction** when we write the procedures, we know what a procedure does, but we have no knowledge of how it does.
 
-![](https://i.postimg.cc/JnpwzkFD/Screen-Shot-2022-01-26-at-2-13-27-AM.png)
+![](https://i.postimg.cc/SKj1fv1s/Screen-Shot-2022-01-26-at-2-18-08-AM.png)
 * Mini Lab that uses procedure and function
 
 ### OOP, Class, Attribute, Method, Object
