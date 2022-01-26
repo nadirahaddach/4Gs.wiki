@@ -146,6 +146,8 @@
 
 **CRUD** :an acronym that stands for Create, Read, Update, and Delete. These are the four most basic operations that can be performed with most traditional database systems. CRUD is the foundation of a database and refers to the four functions that are necessary and important for successful implementation of a persistent storage application.
 
+![](https://i.postimg.cc/y8JnMp99/Screen-Shot-2022-01-26-at-10-36-26-AM.png)
+
 ### Sort, Search-Linear/Binary
 
 **Sort** :the arrangement of an ordered sequence. It is a common operation that is found in many applications, due to its effectiveness in making algorithms more efficient.
