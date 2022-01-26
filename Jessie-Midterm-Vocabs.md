@@ -107,6 +107,8 @@
 ### MVC
 
 **MVC** Acronym for Model, View, and Control. Represents the process of accessing data from a database to a user interface.
+* Model: the data used by a program- this may be a database or a file. 
+* View: displays the objects within an application, and includes anything that the user can see. Controller updates both model and view.	
 
 
 ### Code Sequence, Procedures/Functions, Procedural Abstraction
