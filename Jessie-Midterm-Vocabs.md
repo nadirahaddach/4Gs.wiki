@@ -136,6 +136,8 @@
 
 **Objects** :instances of classes created with specific data.
 
+[webModel.py uses a class](https://github.com/nadirahaddach/4Gs/blob/main/model.py)
+
 ### CRUD
 
 **CRUD** :an acronym that stands for Create, Read, Update, and Delete. These are the four most basic operations that can be performed with most traditional database systems. CRUD is the foundation of a database and refers to the four functions that are necessary and important for successful implementation of a persistent storage application.
