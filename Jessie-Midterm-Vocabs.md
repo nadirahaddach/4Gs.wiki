@@ -26,7 +26,7 @@
 
 **Nibble** is represented by four binary digits, or half a byte. A byte is represented by eight binary digits.
 
-![](https://i.postimg.cc/ZRkmvY9L/Screen-Shot-2022-01-25-at-10-07-51-PM.png)
+![](https://i.postimg.cc/ydrFy5Hn/Screen-Shot-2022-01-26-at-1-15-07-AM.png)
 
 ### Data, Data Abstraction
 
