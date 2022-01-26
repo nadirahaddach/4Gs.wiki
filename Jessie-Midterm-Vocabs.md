@@ -108,15 +108,17 @@
 
 **MVC** Acronym for Model, View, and Control. Represents the process of accessing data from a database to a user interface.
 
+
 ### Code Sequence, Procedures/Functions, Procedural Abstraction
 
 **Code sequence** a series of codes or actions that is in a specific order. 
 
-**Procedure** a section of a program that can perform a specific task repeatedly. 
-
-**Function** used to calculate results from given inputs. 
+**Procedure/function** a section of a program that can perform a specific task. 
 
 **Procedural abstraction** when we write the procedures, we know what a procedure does, but we have no knowledge of how it does.
+
+![](https://i.postimg.cc/JnpwzkFD/Screen-Shot-2022-01-26-at-2-13-27-AM.png)
+* Mini Lab that uses procedure and function
 
 ### OOP, Class, Attribute, Method, Object
 
