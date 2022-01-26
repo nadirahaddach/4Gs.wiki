@@ -75,6 +75,8 @@
 
 **Import** means to bring data in from an external source. It may require conversion of data to another format through certain filters.
 
+* [In our CRUD files, you can see many examples of importing data from python library.] (https://github.com/nadirahaddach/4Gs/commit/081fd74c6cdb421e6475153908d46e5b5cab61c3)
+
 ### Web API, REST, FETCH, Async, Request, Response
 
 **Web API** is an acronym. API stands for Application Programming Interface, which is a collection of definitions and protocols for building and integrating application software. 
