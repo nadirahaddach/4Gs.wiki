@@ -18,7 +18,15 @@
 ## Vocab:
 ### Binary/Hexadecimal, Bit, Nibble, Byte
 
-**The binary system** the way computers count by using 0’s and 1’s. This is also known as base 2. Hexadecimal represents numbers up to 16, and is also known as base 16. A bit is the smallest unit of data in the computer and consists of a single binary value. A nibble is represented by four binary digits, or half a byte. A byte is represented by eight binary digits.
+**The binary system** the way computers count by using 0’s and 1’s. This is also known as base 2. 
+
+**Hexadecimal** represents numbers up to 16, and is also known as base 16.
+
+**Bit** is the smallest unit of data in the computer and consists of a single binary value. 
+
+**Nibble** is represented by four binary digits, or half a byte. A byte is represented by eight binary digits.
+
+![](https://i.postimg.cc/ZRkmvY9L/Screen-Shot-2022-01-25-at-10-07-51-PM.png)
 
 ### Data, Data Abstraction
 
