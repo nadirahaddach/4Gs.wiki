@@ -29,7 +29,7 @@
 ### Lossless, lossy compression
 
 **Lossless compression** used to keep everything in order because it is reversible. It is used for any text files or spreadsheets that need to be kept accurate. 
-![](https://i.postimg.cc/MprrXsc0/Screen-Shot-2022-01-26-at-12-11-16-AM.png)
+![](https://i.postimg.cc/MHTQcYfR/Screen-Shot-2022-01-26-at-12-11-16-AM.png)
 
 **Lossy compression** is not reversible because not everything is completely accurate. This is used for audio files, images, and videos.
 
