@@ -1,5 +1,11 @@
+## Week 8: 
+### Google Search
+### Cross over coding
+#### Switch projects!
 ## Week 7: 
 ![](https://i.postimg.cc/JnsddKJ3/Screen-Shot-2022-01-18-at-5-18-03-PM.png)
+### Graphing, Simulation, Snake
+### Cross over team review
 ## Week 6: 
 ## Week 5: 
 #### Quiz's this week
