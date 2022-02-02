@@ -1,3 +1,6 @@
+## Week 7: 
+![](https://i.postimg.cc/JnsddKJ3/Screen-Shot-2022-01-18-at-5-18-03-PM.png)
+## Week 6: 
 ## Week 5: 
 #### Quiz's this week
 ![](https://i.postimg.cc/NM3dDgxR/Screen-Shot-2022-01-11-at-11-43-33-AM.png)
