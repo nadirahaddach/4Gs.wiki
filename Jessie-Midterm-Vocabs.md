@@ -9,7 +9,7 @@
 
 **Nibble** :represented by four binary digits, or half a byte. 
 
-**Byte** is represented by eight binary digits.
+**Byte** :reduces information and detail to facilitate focus on relevant concepts
 
 ![](https://i.postimg.cc/ydrFy5Hn/Screen-Shot-2022-01-26-at-1-15-07-AM.png)
 
