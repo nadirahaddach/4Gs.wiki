@@ -24,9 +24,9 @@
 
 ## Lossless, lossy compression
 
-**Lossless compression** :used to keep everything in order because it is reversible. It is used for any text files or spreadsheets that need to be kept accurate. 
+**Lossless compression** : Compressing data by reducing the number of bits stored, still guarantees everything in the data can be recovered precisely as the original.
 
-**Lossy compression** :is not reversible because not everything is completely accurate. This is used for audio files, images, and videos.
+**Lossy compression** : Compressing data by reducing the number of bits stored but does not guarantee complete recovery, only the most important details.
 ![](https://i.postimg.cc/ZYBYqgCH/Screen-Shot-2022-01-26-at-12-11-16-AM.png)
 
 
