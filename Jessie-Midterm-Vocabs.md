@@ -33,7 +33,7 @@
 ## Metadata
 
 **Metadata** :data that provides information about other data.
-![](https://i.postimg.cc/PJj7Qz1h/Screen-Shot-2022-02-07-at-9-30-42-AM.png)
+![](https://i.postimg.cc/fWCCPNNY/Screen-Shot-2022-02-07-at-9-30-42-AM.png)
 
 
 ## Computer Network, Parallel/Distributed computing
