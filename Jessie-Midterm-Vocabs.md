@@ -39,7 +39,9 @@
 ## Computer Network, Parallel/Distributed computing
 
 **Computer network** :a set of computers sharing data with each other via communications protocols. 
-**Parallel computing**: when a single computer uses multiple processors to process tasks in parallel, while distributed computing uses multiple computers to complete those tasks, thus “distributing” the work.
+
+**Parallel computing** :when a single computer uses multiple processors to process tasks in parallel
+**Distributed computing** :uses multiple computers to complete those tasks, thus “distributing” the work.
 ![](https://i.postimg.cc/MTsWjGGh/Screen-Shot-2022-01-26-at-10-29-28-AM.png)
 * This page allows users to still interact with it while it is loading other data
 
