@@ -33,8 +33,8 @@
 ## Metadata
 
 **Metadata** :data that provides information about other data.
+![](https://i.postimg.cc/PJj7Qz1h/Screen-Shot-2022-02-07-at-9-30-42-AM.png)
 
-* [The Club Search page has a grid of cards. These cards each contain dropdowns, which when clicked, show information and metadata about each club categories.](https://github.com/nadirahaddach/4Gs/commit/c54c0d81b8442e44aca4d48eea9dcec0f252a1c0)
 
 ## Computer Network, Parallel/Distributed computing
 
