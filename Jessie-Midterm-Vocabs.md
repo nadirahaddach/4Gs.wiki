@@ -51,9 +51,9 @@
 
 **Network protocols** :established rules that dictate the transmission of data between different devices that are part of the same network. 
 
-**TCP/IP protocols** :connect computer systems in a network. TCP stands for transmission control protocol and IP stands for internet protocol. 
+**TCP/IP protocols** :connect computer systems in a network. TCP stands for transmission control protocol and IP stands for internet protocol. It defines how applications can create communication channels and how messages are broken down and transmitted to another device. IP addresses the route making sure it goes to the correct place.
 
-**HTTP** :Stands for hypertext transfer protocol. HTTP is used to send and receive documents in HTML and other files/data on the internet. 
+**HTTP** :Stands for hypertext transfer protocol. HTTP is used to send and receive documents in HTML and other files/data on the internet. It gives access to many other web resource interactions. 
 
 **GET and POST** :two different HTTP methods. 
 
