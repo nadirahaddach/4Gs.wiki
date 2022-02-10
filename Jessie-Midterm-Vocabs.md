@@ -19,8 +19,7 @@
 
 **Data abstraction** :Simplifies a set of data by representing it in a general way and gets rid of unnecessary information
 
-![](https://i.postimg.cc/Pq03Q2kW/Screen-Shot-2022-01-26-at-1-28-02-AM.png)
-* println function in java
+![](https://i.postimg.cc/Prg9vSzr/Screen-Shot-2022-02-10-at-9-03-33-AM.png)
 
 ## Lossless, lossy compression
 
