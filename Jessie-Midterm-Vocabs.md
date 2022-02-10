@@ -101,6 +101,7 @@
 * Model: the data used by a program- this may be a database or a file. 
 * View: displays the objects within an application, and includes anything that the user can see. 
 * Controller: updates both model and view.	
+![](https://i.postimg.cc/G3T6yDNq/Screen-Shot-2022-02-10-at-12-09-36-PM.png)
 
 
 ## Code Sequence, Procedures/Functions, Procedural Abstraction
