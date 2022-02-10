@@ -39,7 +39,7 @@
 
 **Computer network** :a set of computers sharing data with each other via communications protocols. 
 
-**Parallel computing** :when a single computer uses multiple processors to process tasks in parallel
+**Parallel computing** :when a single computer uses multiple processors to process tasks in parallel. A computing system where one sequential computing is broken into little
 
 **Distributed computing** :uses multiple computers to complete those tasks, thus “distributing” the work.
 ![](https://i.postimg.cc/MTsWjGGh/Screen-Shot-2022-01-26-at-10-29-28-AM.png)
