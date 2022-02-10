@@ -17,7 +17,7 @@
 
 **Data** :Information that computers use in order to run programs
 
-**Data abstraction** :Simplifies a set of data by representing it in a general way
+**Data abstraction** :Simplifies a set of data by representing it in a general way and gets rid of unnecessary information
 
 ![](https://i.postimg.cc/Pq03Q2kW/Screen-Shot-2022-01-26-at-1-28-02-AM.png)
 * println function in java
