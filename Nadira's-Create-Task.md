@@ -1,1 +1,1 @@
-.
+RGB, Pink scale
