@@ -143,5 +143,7 @@
 **Linear search** :a sort/search algorithm that finds an element or value in a list by searching each element/value in the list sequentially until the desired element/value is found in the list.
 
 **Binary Search** :finds the middle element recursively until the middle element matches with a searched element
+![](https://i.postimg.cc/Cx4G5Fgw/Screen-Shot-2022-02-10-at-2-04-06-PM.png)
+![](https://i.postimg.cc/Cx4G5Fgw/Screen-Shot-2022-02-10-at-2-04-06-PM.png)
 
 
