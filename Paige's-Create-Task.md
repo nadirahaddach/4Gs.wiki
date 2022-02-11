@@ -7,3 +7,9 @@ students.
 ### Testing with this version seeing if I could connect all the inputs
 ![](https://i.postimg.cc/9XPXtg8v/Screen-Shot-2022-02-10-at-10-16-19-PM.png)
 ![](https://i.postimg.cc/hP3k99Bk/Screen-Shot-2022-02-10-at-10-16-12-PM.png)
+### One list
+### An input
+### An algorithm
+### One procedure
+### Instructions for output
+### Calls to your student-developed procedure
