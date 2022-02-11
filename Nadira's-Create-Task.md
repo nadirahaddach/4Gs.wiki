@@ -1,4 +1,4 @@
-Description: Rgb with grayscale feature (Katie made) that dynamically changes RGB values. In the process of making pinkscale feature.
+## Description: Rgb with grayscale feature (Katie made) that dynamically changes RGB values. In the process of making pinkscale feature.
 
 Overview of the CB "Create Performance Task"
 Final program code (created independently or collaboratively)
