@@ -51,7 +51,10 @@
 * The computers, data, and tasks can be very different from each other
 * Needs a network
 * Can take a longer time based on the network 
-
+### Quizzes
+![](https://i.postimg.cc/wxVW0wb9/Screenshot-2022-02-11-114016.png)
+![](https://i.postimg.cc/SNxg5cwC/Screenshot-2022-02-11-114000.png)
+![](https://i.postimg.cc/ZKswhCSg/Screenshot-2022-02-11-113942.png)
 
 
 
