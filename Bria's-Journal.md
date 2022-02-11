@@ -1,3 +1,61 @@
+## 4.1 The Internet:
+* A packet - a small amount of data sent over a network that includes the sound and the destination info
+* Computers are capable of sending and receiving data
+* A computer network - a group of interconnected computing devices capable of send or receiving data
+* A computer system - a ground of computer devices and programs working together for a joint purpose
+* Packet switching -- the message file is broken up into a packet and sent in any order. The packets are reassembled by the recipient’s device
+* A path - a sequence of directly connected computing devices that begins at the sender and ends at the receiver
+* Routing is the process of finding a path from sender to receiver
+* Bandwidth - the maximum of data that can be sent in a fixed amount of time on a computer network measured in bits per second
+* A protocol is an agreed-upon set of rules that specify the behavior of a system
+* Network Access Layer
+* Focuses on the hardware and protocols that carry 0s and 1s between two devices
+* Ethernet 
+* Network Access/ Internet
+* A packet contains data that is benign transmitted as well as meta data containing information used for routing information
+* The internet was designed to be scalable- able to change in size to meet the demands
+* Transport Layer - how packers are sent and for what
+* Reliability -- sender gets a receipt back resend as needed
+* TCP (transport control protocol) does error checking and error recovery so it is slower
+* Unreliability -- send and forget
+* UDP (user datagram protocol) performs error checking but it discords erroneous packets
+* Port-- purpose -- number assigned to an application or service
+* Application Layer
+* DNS (domain name service) -- an app that has a DB matching human names with IPS
+* Holds a database of mapping names to IPs
+* The World Wide Web is a network of linked data and programs running over the Internet
+## 4.2 Fault Tolerance
+* Network with wires connect to every device is redundant because it allows communication between each device and it uses more resources
+* If one of the path’s goes down then the devices can still communicate
+* Its fault tolerant because you can still access that device through a different path
+* Adding more devices with more network connections makes the network stronger
+## 4.3 Parallel and Distributed Computing
+* A computers needs to handle many tasks as it operates
+* System tasks: the operating system has tasks like scheduling what it will be doing, managing hardware, and working with the network
+* User Tasks: executing programs that the user has selected 
+* Running tasks can be done sequentially  in parallel and be distribute to other computers
+* Sequential computing: doing tasks one after another 
+* In order, one at a time
+* Limited hardware(its one has one CPU)
+* Tasks are dependent (you need task a to do task b)
+* Parallel Computing
+* Program is broken into multiple smaller sequential computer operations some performed at the same time
+* Normally done on the same computer
+* Consists of a parallel portion and a sequential portion
+* Pros: Hardware Driven, Faster Operations, Data Driven, Solutions using parallel computing are more effective then sequential computing
+* Time equals the longest time taken on any given processor
+* Speed Up time is the parallel total time divide by the sequential total time
+* Distributed Computing
+* Sending tasks from one computer to one or more others
+* Can mix sequential and parallel computing
+* The computers, data, and tasks can be very different from each other
+* Needs a network
+* Can take a longer time based on the network 
+
+
+
+
+
 # TOC
 1. [Week 1](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Journal/_edit#week-1)
 2. [Week 2](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Journal/_edit#week-2)
