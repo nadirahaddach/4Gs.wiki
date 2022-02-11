@@ -52,6 +52,9 @@ where you have defined:
 - - the return type (if necessary)
 - - one or more parameters
 - - **Example:**
+```
+return img_list  # list is returned with all the attributes for each image dictionary
+```
 <br>
 
 - An algorithm that includes sequencing, selection, and iteration that is in the
