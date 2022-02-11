@@ -60,6 +60,19 @@ return img_list  # list is returned with all the attributes for each image dicti
 - An algorithm that includes sequencing, selection, and iteration that is in the
 body of the selected procedure
 - - **Example:**
+```
+ img_dict[‘hex_array_GRAY’] = []
+        img_dict[‘binary_array_GRAY’] = []
+        # for grayscale binary/hex changes
+        for pixel in img_dict[‘gray_data’]:
+            # hexadecimal conversions
+            hex_value = hex(pixel[0])[-2:] + hex(pixel[1])[-2:] + hex(pixel[2])[-2:]
+            hex_value = hex_value.replace(“x”, “0")
+            img_dict[‘hex_array_GRAY’].append(“#” + hex_value)
+            # binary conversions
+            bin_value = bin(pixel[0])[2:].zfill(8) + ” ” + bin(pixel[1])[2:].zfill(8) + ” ” + bin(pixel[2])[2:].zfill(8)
+            img_dict[‘binary_array_GRAY’].append(bin_value)
+```
 <br>
 
 - Calls to your student-developed procedure
