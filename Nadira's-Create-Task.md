@@ -32,6 +32,7 @@ var imageType = 2;
         }
 ```
 <br>
+
 - Use of at least one list (or other collection type) to represent a collection of
 data that is stored and used to manage program complexity and help fulfill
 the program’s purpose
