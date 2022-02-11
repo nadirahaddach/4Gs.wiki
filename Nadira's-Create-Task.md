@@ -55,6 +55,20 @@ where you have defined:
 ```
 return img_list  # list is returned with all the attributes for each image dictionary
 ```
+```
+var imageType = 2;
+        function toggle() {
+            if (imageType == 2) {
+                $(‘#colorscale’).hide()
+                $(‘#grayscale’).show()
+                imageType = 1; <!-- allows for toggling back and forth -->
+            } else {
+                $(‘#grayscale’).hide()
+                $(‘#colorscale’).show()
+                imageType = 2; <!-- allows for toggling back and forth -->
+            }
+        }
+```
 <br>
 
 - An algorithm that includes sequencing, selection, and iteration that is in the
@@ -77,9 +91,9 @@ body of the selected procedure
 
 - Calls to your student-developed procedure
 - - **Example:**
-<br>
-
-- Instructions for output (tactile, audible, visual, or textual) based on input and
-program functionality
-- - **Example:**
+```
+img class=“img-responsive py-3” id=img{{loop.index}} alt=“” width=“256” height=“Auto” src=“{{image.base64}}“>
+                            <p hidden id=“img_orig{{loop.index}}“>{{image.base64}}</p>
+                            <button onclick=“toggle()“>Grayscale!</button>
+```
 <br>
