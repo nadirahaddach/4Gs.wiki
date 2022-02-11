@@ -22,3 +22,8 @@
 ![](https://i.postimg.cc/436vn3DX/Screen-Shot-2022-02-11-at-11-41-33-AM.png)
 ![](https://i.postimg.cc/52wQSRn3/Screen-Shot-2022-02-11-at-11-43-19-AM.png)
 ![](https://i.postimg.cc/B6187Z0d/Screen-Shot-2022-02-11-at-11-44-59-AM.png)
+
+## Quiz Corrections
+* Fault Tolerance #6) What is the minimum number of connections that would need to be removed from the network in order for device A to not be able to communicate with device F?
+* Correct answer: 2
+* Explanation: Correct. Removing the connections between C and F and between F and H will prevent devices A and F from communicating.
