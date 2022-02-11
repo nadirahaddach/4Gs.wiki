@@ -44,6 +44,7 @@ def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of st
         ]
 ```
 <br>
+
 - At least one procedure that contributes to the program’s intended purpose,
 where you have defined:
 - - the procedure’s name
@@ -51,13 +52,16 @@ where you have defined:
 - - one or more parameters
 - - **Example:**
 <br>
+
 - An algorithm that includes sequencing, selection, and iteration that is in the
 body of the selected procedure
 - - **Example:**
 <br>
+
 - Calls to your student-developed procedure
 - - **Example:**
 <br>
+
 - Instructions for output (tactile, audible, visual, or textual) based on input and
 program functionality
 - - **Example:**
