@@ -3,17 +3,14 @@
 ### 4.1-4.3 Notes
 4.1 Internet
 Packets: small amounts of data sent over a network
-
 Form computer systems: a group of computing devices and programs working together for a joined purpose (mobile phones, keyboards, touch screens, barcode scanners) 
 
-Form computer networks
-Group of interconnected computing devices capable of sending or receiving data
+Form computer networks- Group of interconnected computing devices capable of sending or receiving data
 
 Sender's message gets broken up into packets, then sent on different things
 Router: guids packet to receiver
 
 Packet switching: message or file that is broken up into packets that is sent in any 
-
 A path between two computing devices on a directly connected computing decivdes 
 
 Bandwidth: 
@@ -21,9 +18,6 @@ The speed at which the packet and information will flow (measure in bits/sec)
 The max amount of data that can be sent in a fixed amount of time on a computer network
 
 Protocol Models
-
-
-
 TCP model
 Several Protocols in the Link/Network Access Layer
 
@@ -33,18 +27,16 @@ Ethernet cables
 Network interface cards
 
 Internet layer 
-Packets are sent through various routers
-Each router has its own mac address
-Each packet has sending and receiving IP address
-Each packet has sending and receiving MAC address 
-Can go through various paths
-“Scalability”
-The internet can change size to meet demands
-The internet is made up of Autonomous systems (AS)
-These include large “intranets”
-Intranets are made up of 100s of Local Area Networks 
-IP addresses
-Split into network and device portion
+Packets are sent through various routers 
+- Each router has its own mac address
+- Each packet has sending and receiving IP address
+- Each packet has sending and receiving MAC address 
+Can go through various paths “Scalability”
+- The internet can change size to meet demands
+- The internet is made up of Autonomous systems (AS)
+- These include large “intranets”
+Intranets are made up of 100s of Local Area Networks (IP addresses)
+- Split into network and device portion
 
 Transport Layers: 
 TCP 
