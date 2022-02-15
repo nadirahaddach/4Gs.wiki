@@ -11,12 +11,12 @@
 _Packets:_ small amounts of data sent over a network
 _Form computer systems:_ a group of computing devices and programs working together for a joined purpose (mobile phones, keyboards, touch screens, barcode scanners) 
 
-Form computer networks- Group of interconnected computing devices capable of sending or receiving data
+_Form computer networks:_ Group of interconnected computing devices capable of sending or receiving data
 
 Sender's message gets broken up into packets, then sent on different things
 _Router:_ guids packet to receiver
 
-Packet switching: message or file that is broken up into packets that is sent in any 
+_Packet switching:_ message or file that is broken up into packets that is sent in any 
 A path between two computing devices on a directly connected computing decivdes 
 
 _Bandwidth: _
