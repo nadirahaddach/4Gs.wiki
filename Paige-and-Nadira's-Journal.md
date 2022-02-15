@@ -6,19 +6,19 @@
 <br>
 [Nadira's Create Task](https://github.com/nadirahaddach/4Gs/wiki/Nadira's-Create-Task)
 ### 4.1-4.3 Notes
-4.1 Internet
-Packets: small amounts of data sent over a network
-Form computer systems: a group of computing devices and programs working together for a joined purpose (mobile phones, keyboards, touch screens, barcode scanners) 
+**4.1 Internet**
+_Packets:_ small amounts of data sent over a network
+_Form computer systems:_ a group of computing devices and programs working together for a joined purpose (mobile phones, keyboards, touch screens, barcode scanners) 
 
 Form computer networks- Group of interconnected computing devices capable of sending or receiving data
 
 Sender's message gets broken up into packets, then sent on different things
-Router: guids packet to receiver
+_Router:_ guids packet to receiver
 
 Packet switching: message or file that is broken up into packets that is sent in any 
 A path between two computing devices on a directly connected computing decivdes 
 
-Bandwidth: 
+_Bandwidth: _
 The speed at which the packet and information will flow (measure in bits/sec)
 The max amount of data that can be sent in a fixed amount of time on a computer network
 
