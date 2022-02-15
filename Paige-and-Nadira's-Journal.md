@@ -7,6 +7,7 @@
 [Nadira's Create Task](https://github.com/nadirahaddach/4Gs/wiki/Nadira's-Create-Task)
 ### 4.1-4.3 Notes
 **4.1 Internet**
+<br>
 _Packets:_ small amounts of data sent over a network
 _Form computer systems:_ a group of computing devices and programs working together for a joined purpose (mobile phones, keyboards, touch screens, barcode scanners) 
 
