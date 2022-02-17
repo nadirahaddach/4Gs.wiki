@@ -6,6 +6,7 @@
 ![](https://i.postimg.cc/hvyN4Vnj/Screen-Shot-2022-02-16-at-11-17-02-AM.png)
 ### Nadira's Practice MCQ
 ### Paige's Practice MCQ
+![](https://i.postimg.cc/NFsKWvMw/Screen-Shot-2022-02-17-at-11-20-47-AM.png)
 ### TPT 10 notes
 ## Week 9:
 ### Create Task
