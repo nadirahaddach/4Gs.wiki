@@ -113,6 +113,22 @@ Correct: Individuals who sign up for a premium account
 Why: People with premium account do not get ads. 
 
 ### TPT 10 notes
+TPT 10
+
+Collaboration 
+Come up with ideas
+ Teamwork
+Design process
+Communication 
+Dara and Abstraction
+Abstraction: don't have to show little details
+Real-life: know how to drive the car but doesn't know how it works
+Data abstraction: variables and lists
+Information v data: Info is an analysis of data
+Algorithm: sequence of steps
+Variables (data) required for a result
+Data structure: Method of organizing data
+
 ## Week 9:
 ### Create Task
 [Paige's Create Task](https://github.com/nadirahaddach/4Gs/wiki/Paige's-Create-Task)
