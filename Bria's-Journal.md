@@ -1,3 +1,49 @@
+## Week 10 Collegeboard Work
+### Big Idea 5 Quizzes
+![](https://i.postimg.cc/hthQ4NMS/Screenshot-2022-02-17-190658.png)
+### Collegeboard MCQ Score and Correction
+![](https://i.postimg.cc/ydn7Z8Y2/Screenshot-2022-02-17-190726.png)
+1. Q14 Error in isIncreasing procedure
+>My Answer: In line 6, < should be changed to ≥.<br> Correct Answer: Lines 8 and 12 should be interchanged.
+* I got this question wrong because I did not use an actual list to test each answer choice as I usually do. I thought that switching the sign to the opposite sign would easily solve the problem, but this just creates a larger problem because the return values will always be true if there is a value that increases. This means that it would not check each item in the list to see if the entire list is increasing. This was not an error in understanding but more just an error in my method for testing each solution. 
+
+2. Q9 Digital representation of audio signal
+>My Answer: An analog audio signal is measured as a sequence of operations that describe how the sound can be reproduced. The operations are represented at the lowest level as programming instructions. <br> Correct Answer: An analog audio signal is measured at regular intervals. Each measurement is stored as a sample, which is represented at the lowest level as a sequence of bits.
+* I got this question wrong because I didn't know the content for that question. The correct answer is C because analog signals are sampled digitally at interviews and are represented by bit. This makes sense because audio signals are represented by data on a computer is made up of bits, so I should have assumed that bits were important to this question I can learn more about this topic by reviewing Big Idea 2 specifically 2.1 where Binary is covered. 
+
+3. Q22 Code segments that move robot along same path
+>My Answer: D <br> Correct Answer: A
+* The initial code segment given makes the robot end in the bottom right corner. I was able to figure this part of the question right, but I selected the wrong code segment. In the code segment I chose the robot will end up in the upper right corner because it turns left initially then it proceeds to move forward, so it starts the wrong direction. Answer choice A is correct because the robot ends up in the lower righthand corner. I think I just need to be more careful with analyzing the code segments and making sure that they are returning the result that I think they are. 
+
+4. Q23 True statement about the Internet
+>My Answer: The Internet is a computer network that uses proprietary communication protocols. <br> Correct Answer: The Internet is designed to scale to support an increasing number of users.
+* I got this question wrong because I still am having some trouble understanding the Internet unit and I have to go back and review Big Idea 4. 
+
+5. Q32 Statement about public key encryption
+>My Answer: Public key encryption is not considered a secure method of communication because a public key can be intercepted. <br> Correct Answer: Public key encryption enables parties to initiate secure communications through an open medium, such as the Internet, in which there might be eavesdroppers.
+* My assumption was that public keys would be able to be intercepted because they are publicly communicated over the internet.However they are still secure even if a unauthorized individual accesses the public key. I still need to review this topic more from Big Idea 5 specifically topic 5.6.
+
+6. Q36 Why information is hard to remove from Internet 
+>My Answer: There are potentially an extremely large number of devices on the Internet that may contain the information. <br> Correct Answer: All personal information is stored online using authentication measures, making the information hard to access.
+*  misread the problem because I thought it was asking what is the most likely reason that information is hard to remove from the internet. I was thinking that the personal information could be hard to remove because it is on many devices. However the question was asking the opposite, so answer choice D makes the most sense because the internet is so far reaching that personal information is pretty hard to keep secure. 
+
+7. Q44 Storing real numbers values using an approximation
+>My Answer: The account balances are represented using a fixed number of bits, resulting in overflow errors. <br> Correct Answer: The account balances are represented using a fixed number of bits, resulting in round-off errors.
+* I got this question wrong because I confused the different types of errors that a program can have. I can review this idea by review Big Idea 2.1.
+
+8. Q49 Ability of computers to solve problems
+>My Answer: Any problem can be solved algorithmically, though some algorithmic solutions require a very large amount of data storage to execute. <br> Correct Answer: There exist some problems that cannot be solved algorithmically using any computer.
+* I forgot about undecidable problems that we learned about in Big Idea 3.18. The correct answer is that some problems cannot be solved with an algorithm despite if there is a heuristic solution for it.
+
+9. Q59 Data not provided by user device
+>My Answer: Adrianna’s preferred running distance <br> Correct Answer: The current locations of other RunRoutr users
+* I got this question wrong because the answer choice I selected would be something that you could get from Adrianna's phone. C would be the only option because it's the only option that can be obtained from Adrianna's phone. This was just a logistical error on my part. 
+
+10. Q66 Set bonus points based on timer
+>My Answer: A and C <br> Correct Answer: A and D
+* I didn't know the difference between answer choice C and D, so I just picked a random one. I think in the future I need to test more values in all the code segments to make sure that the code segments I pick work for each test instance. 
+
+
 ## 4.1 The Internet:
 * A packet - a small amount of data sent over a network that includes the sound and the destination info
 * Computers are capable of sending and receiving data
