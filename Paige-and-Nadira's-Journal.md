@@ -5,6 +5,7 @@
 ### Paige quiz 5.1-5.6
 ![](https://i.postimg.cc/hvyN4Vnj/Screen-Shot-2022-02-16-at-11-17-02-AM.png)
 ### Nadira's Practice MCQ
+![](https://i.postimg.cc/vZf6KbtT/Screen-Shot-2022-02-22-at-3-14-05-PM.png)
 ### Nadira's Practice MCQ Corrections
 3) The second variable is assigned to 100 rather than 200.
 14) Automatically would return true without checking other values.
