@@ -5,6 +5,22 @@
 ### Paige quiz 5.1-5.6
 ![](https://i.postimg.cc/hvyN4Vnj/Screen-Shot-2022-02-16-at-11-17-02-AM.png)
 ### Nadira's Practice MCQ
+### Nadira's Practice MCQ Corrections
+3) The variable second, while initially assigned the value 200, is later assigned the value of temp, which is 100.
+14) By making this change, the procedure will immediately return true any time it encounters a value that is greater than or equal to the preceding value. It will not check any subsequent values in the list.
+22)The given code segment causes the robot to end in the lower-right corner of the grid, facing toward the top of the grid. In this code segment, since MOVE_FORWARD is outside the inner loop, the robot moves forward 1 time for each iteration of the outer loop and rotates left count number of times for each iteration of the inner loop. The robot ends in the center square of the grid, facing toward the bottom of the grid.
+25) The procedure does not return the value of n * n. For a procedure to return n * n, it could initialize result to 0 and then repeatedly add n to result a total of n times.
+29) The algorithm in the flowchart calculates the product of j and k rather than the sum of j and k.
+33) An algorithm that runs in reasonable time can show significant improvement over an algorithm that does not run in reasonable time, even on a slower computer.
+34) An incorrect trial count occurs because there are two calls to RANDOM for each iteration of the loop instead of one. Interchanging lines 5 and 9 will not correct this error.
+40) Some individuals lack access to computing devices because the devices are prohibitively expensive. Offering low-cost devices may help reduce the digital divide for these individuals.
+42) This result would be displayed if the code segment counted the number of even values in the list rather than the number of odd values.
+46) Any ordering of the three steps will identify the correct restaurant. Sequence I will work. Filtering by number of ratings will remove restaurants without any ratings. Then filtering by payment type will remove the restaurants that do not accept credit cards. Then sorting by rating will put the greatest customer rating at the top of the list.
+47) This expression will evaluate to true for restaurants with a correct customer rating and will evaluate to false for restaurants with an incorrect customer rating, regardless of the price range. The intent is to return true only for restaurants with the correct price range and the correct customer rating.
+55) This code segment removes the last element of the list, then attempts to access an element at index len. This causes an error because there is no longer an element at index len.
+60) The application only sends notifications to compatible users who are nearby. Since not all people will be considered compatible, users are unlikely to be able to identify all other users in the area.
+65) Since hot is true, the body of the IF statement is executed. Since hot AND humid evaluates to false, false is displayed.
+70) This code segment assigns the characters from the start of the string to one past position n to the variable left. The code segment then assigns the characters from one before position n to the end of the string to the variable right. It then concatenates left and right and assigns the result to newStr. For example, if oldStr is "best" and n is 3, the code segment assigns "best" to left, "est" to right, and "bestest" to newStr.
 ### Paige's Practice MCQ
 ![](https://i.postimg.cc/NFsKWvMw/Screen-Shot-2022-02-17-at-11-20-47-AM.png)
 ### Paige's Practice MCQ Corrections
