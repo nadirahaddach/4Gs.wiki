@@ -27,6 +27,7 @@ Using the list as a parameter the grade calculator will act as a procedure and r
 ![](https://i.postimg.cc/sXvKyZLQ/Screen-Shot-2022-02-27-at-11-45-39-AM.png)
 ### 2. VIDEO
 
-https://user-images.githubusercontent.com/89223526/155898040-b5d82cf4-1368-4fd9-8816-b6c77d86e5ae.mov
+https://user-images.githubusercontent.com/89223526/155898367-f4569395-928d-4aee-8a0e-2f644363ff11.mp4
+
 
 
