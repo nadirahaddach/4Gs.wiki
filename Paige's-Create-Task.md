@@ -20,7 +20,7 @@ Using the list as a parameter the grade calculator will act as a procedure and r
 ##### Iteration: Continues to run through the function for each input repeating steps. 
 #### □ Calls to your student-developed procedure 
 ![](https://i.postimg.cc/bN0DNdpJ/Screen-Shot-2022-02-27-at-11-05-42-AM.png)
-
+##### Calculate GPA button calls to the function
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 ![](https://i.postimg.cc/pXK8hqYP/Screen-Shot-2022-02-27-at-11-04-02-AM.png)
 ![](https://i.postimg.cc/sXvKyZLQ/Screen-Shot-2022-02-27-at-11-45-39-AM.png)
