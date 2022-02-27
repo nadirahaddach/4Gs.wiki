@@ -1,6 +1,7 @@
 # GPA Calculator
 ### goal: to create page that allows students to find GPA for the trimester
 #### Requirements: one list, an input, an algorithm, one procedure, instructions for output, and calls to your student-developed procedure.
+![](https://i.postimg.cc/y6vk3t2h/Screen-Shot-2022-02-27-at-10-49-59-AM.png)
 ### 1. PROGRAM CODE
 #### □ Instructions for input from one of the following:
 “Enter your grade in the form of a letter grade for each class:”
