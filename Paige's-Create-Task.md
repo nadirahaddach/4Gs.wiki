@@ -1,14 +1,6 @@
 # GPA Calculator
 ### goal: to create page that allows students to find GPA for the trimester
 #### Requirements: one list, an input, an algorithm, one procedure, instructions for output, and calls to your student-developed procedure.
-### One list: Planning on using a list to store the letter grade values that are inputted by the user. 
-### An input: The grades the user inputs. 
-### An algorithm: The calculator itself is an algorithm
-### One procedure: Using the list as a parameter the grade calculator will act as a procedure and return the value of the GPA after being calculator
-### Instructions for output: Output will be the GPA displayed in text
-### Calls to your student-developed procedure: The calculate button will take all the inputted values and start the procedure
-### What I need to work on:
-#### - making the inputs connect to each other so I can calculate GPA 
 ### 1. PROGRAM CODE
 #### □ Instructions for input from one of the following:
 “Enter your grade in the form of a letter grade for each class:”
@@ -22,3 +14,12 @@ The calculator
 
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 
+#### Plan
+### One list: Planning on using a list to store the letter grade values that are inputted by the user. 
+### An input: The grades the user inputs. 
+### An algorithm: The calculator itself is an algorithm
+### One procedure: Using the list as a parameter the grade calculator will act as a procedure and return the value of the GPA after being calculator
+### Instructions for output: Output will be the GPA displayed in text
+### Calls to your student-developed procedure: The calculate button will take all the inputted values and start the procedure
+### What I need to work on:
+#### - making the inputs connect to each other so I can calculate GPA 
