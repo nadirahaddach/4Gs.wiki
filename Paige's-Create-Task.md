@@ -17,3 +17,5 @@ students.
 #### - making the inputs connect to each other so I can calculate GPA 
 ### 1. PROGRAM CODE
 #### □ Instructions for input from one of the following:
+“Enter your grade in the form of a letter grade for each class:”
+
