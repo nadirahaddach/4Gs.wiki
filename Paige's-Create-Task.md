@@ -13,7 +13,7 @@
 Using the list as a parameter the grade calculator will act as a procedure and return the value of the GPA after being calculator
 #### □ An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure 
 Sequencing 
-
+![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
 #### □ Calls to your student-developed procedure 
 ![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
