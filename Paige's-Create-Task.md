@@ -19,10 +19,9 @@ Using the list as a parameter the grade calculator will act as a procedure and r
 ##### Selection: The code is only run if the user inputs their grades, also the grades are within the correct grading system. 
 ##### Iteration: Continues to run through the function for each input repeating steps. 
 #### □ Calls to your student-developed procedure 
-
+![](https://i.postimg.cc/bN0DNdpJ/Screen-Shot-2022-02-27-at-11-05-42-AM.png)
 ![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 ![](https://i.postimg.cc/pXK8hqYP/Screen-Shot-2022-02-27-at-11-04-02-AM.png)
-![](https://i.postimg.cc/bN0DNdpJ/Screen-Shot-2022-02-27-at-11-05-42-AM.png)
 ### 2. VIDEO
 
