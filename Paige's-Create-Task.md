@@ -10,7 +10,7 @@
 ##### User will enter letter grades for each class
 #### □ Use of at least one list (or other collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose
 ![](https://i.postimg.cc/WpYJRHm4/Screen-Shot-2022-02-27-at-11-30-49-AM.png)
-##### Uses inputs provided by user to then store the 
+##### Uses inputs provided by user to then store them as lower case only. This allows the function to work weather the input is put in uppercase or lowercase. 
 #### □ At least one procedure that contributes to the program’s intended purpose, where you have defined: 
 Using the list as a parameter the grade calculator will act as a procedure and return the value of the GPA after being calculated. 
 #### □ An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure 
