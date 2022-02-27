@@ -16,5 +16,6 @@ The calculator
 ![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 ![](https://i.postimg.cc/pXK8hqYP/Screen-Shot-2022-02-27-at-11-04-02-AM.png)
+![](https://i.postimg.cc/bN0DNdpJ/Screen-Shot-2022-02-27-at-11-05-42-AM.png)
 ### 2. VIDEO
 
