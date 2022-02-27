@@ -12,10 +12,12 @@
 #### □ At least one procedure that contributes to the program’s intended purpose, where you have defined: 
 Using the list as a parameter the grade calculator will act as a procedure and return the value of the GPA after being calculator
 #### □ An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure 
-##### Sequencing 
 ![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
+##### Sequencing: First the algorithm checks if what was inputted was an a, if it would that would be stored as a 4 if not then it would move to the next variable that could be inputted. 
 ##### Selection: The code is only run if the user inputs their grades, also the grades are within the correct grading system. 
+##### Iteration: Continues to run through the function for each input repeating steps. 
 #### □ Calls to your student-developed procedure 
+
 ![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 ![](https://i.postimg.cc/pXK8hqYP/Screen-Shot-2022-02-27-at-11-04-02-AM.png)
