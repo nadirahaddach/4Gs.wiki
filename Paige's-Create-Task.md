@@ -15,5 +15,5 @@ students.
 ### Calls to your student-developed procedure: The calculate button will take all the inputted values and start the procedure
 ### What I need to work on:
 #### - making the inputs connect to each other so I can calculate GPA 
-#### - make the database connect for CRUD operations ( maybe look into different ways I can do this without making new database)
-#### - make it look more like a wireframe
+1. PROGRAM CODE
+
