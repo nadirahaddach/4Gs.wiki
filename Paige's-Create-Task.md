@@ -16,4 +16,4 @@ students.
 ### What I need to work on:
 #### - making the inputs connect to each other so I can calculate GPA 
 ### 1. PROGRAM CODE
-
+#### □ Instructions for input from one of the following:
