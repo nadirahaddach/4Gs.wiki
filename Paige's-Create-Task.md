@@ -13,7 +13,7 @@ Using the list as a parameter the grade calculator will act as a procedure and r
 #### □ An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure 
 The calculator
 #### □ Calls to your student-developed procedure 
-
+![](https://i.postimg.cc/Nfjb1hFQ/Screen-Shot-2022-02-27-at-11-00-33-AM.png)
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 
 ### 2. VIDEO
