@@ -14,7 +14,7 @@ The calculator
 
 #### □ Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 
-#### Plan
+### Plan
 #### One list: Planning on using a list to store the letter grade values that are inputted by the user. 
 #### An input: The grades the user inputs. 
 #### An algorithm: The calculator itself is an algorithm
