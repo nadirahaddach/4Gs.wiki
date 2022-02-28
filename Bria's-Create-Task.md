@@ -1,4 +1,29 @@
 ## Idea: Map Geo guesser game
+![](https://i.postimg.cc/XYs1Mj3m/Screenshot-2022-02-27-154202.png)
+![](https://i.postimg.cc/3rjB58F1/Screenshot-2022-02-27-154400.png)
+![](https://i.postimg.cc/fRHsHQPT/Screenshot-2022-02-27-155132.png)
+![](https://i.postimg.cc/MKWggrVc/Screenshot-2022-02-27-155730.png)
+
+<br><br>
+* The first program code segment must show how data have been stored in the list.
+![](https://i.postimg.cc/3wpGX1L1/Screenshot-2022-02-27-152724.png)
+<br>
+* The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.<br>
+![](https://i.postimg.cc/yYMYmHwq/Screenshot-2022-02-27-152944.png)
+<br>
+
+* The first program code segment must be a student-developed procedure
+![](https://i.postimg.cc/dQ8Kbyff/Screenshot-2022-02-27-153106.png)
+![](https://i.postimg.cc/qM4d47Vv/Screenshot-2022-02-27-153146.png)
+![](https://i.postimg.cc/brHck7bP/Screenshot-2022-02-27-153256.png)
+<br>
+* The second program code segment must show where your student-developed procedure is being called in your program.
+
+![](https://i.postimg.cc/zf99MzF5/Screenshot-2022-02-27-153400.png)
+
+
+
+<br><br><br><br>
 Description: It's a game about guessing the different locations at Del Norte to help new students adapt to their school and learn the map quicker. 
 ![](https://i.postimg.cc/65kjb3mW/Untitled-drawing.png)
 ### [Overview of the Create Task](https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles)
