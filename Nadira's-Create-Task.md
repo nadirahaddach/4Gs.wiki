@@ -96,3 +96,16 @@ img class=“img-responsive py-3” id=img{{loop.index}} alt=“” width=“256
                             <button onclick=“toggle()“>Grayscale!</button>
 ```
 <br>
+
+**Written Responses:**
+3
+a) The overall purpose of this program is to give students an opportunity to display artwork in a fun and creative way. Students will be able to display their art in different color schemes, giving a different perspective on the work. The functionality shown in the video is the user clicking the greyscale button turning the image grey as well as the user clicking the bluescale button which changes the photo to blue. The input demonstrated here is the user clicking the button, being the input, and the image changing colors, being the output. 
+
+b)
+```
+def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of static images is defaulted
+    if img_list is None:  # info: color_dict is defined with defaults and these are the images showing up
+        img_list = [
+            {‘source’: “Ceramics 2”, ‘label’: “Katie Hickman”, ‘file’: “katiergbbb.jpeg”},
+        ]
+```
