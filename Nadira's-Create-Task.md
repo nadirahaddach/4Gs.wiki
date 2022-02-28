@@ -99,10 +99,9 @@ img class=“img-responsive py-3” id=img{{loop.index}} alt=“” width=“256
 
 **Written Responses:**
 <br>
-3
-a) The overall purpose of this program is to give students an opportunity to display artwork in a fun and creative way. Students will be able to display their art in different color schemes, giving a different perspective on the work. It could also be part of an activity to create art and then greyscale it to get a final result. The functionality shown in the video is the user clicking the greyscale button turning the image grey as well as the user clicking the bluescale button which changes the photo to blue. Also, the artwork displays the name of the creator. The video demonstrates inputs and outputs. The input demonstrated here is the user clicking the button, being the input, and the image changing colors, being the output. 
+3a) The overall purpose of this program is to give students an opportunity to display artwork in a fun and creative way. Students will be able to display their art in different color schemes, giving a different perspective on the work. It could also be part of an activity to create art and then greyscale it to get a final result. The functionality shown in the video is the user clicking the greyscale button turning the image grey as well as the user clicking the bluescale button which changes the photo to blue. Also, the artwork displays the name of the creator. The video demonstrates inputs and outputs. The input demonstrated here is the user clicking the button, being the input, and the image changing colors, being the output. 
 <br>
-b)
+3b)
 ```
 def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of static images is defaulted
     if img_list is None:  # info: color_dict is defined with defaults and these are the images showing up
@@ -132,10 +131,10 @@ def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of st
         # grayscale
         img_dict['gray_data'] = []
 ```
-The name of the list being used in this code segment is "img_list". The data in the list represents the image file displayed on the page. The list also consists of the source/label, metadata about the image. The list manages complexity in my program by preventing repetition of the code segment for each reference. Without the list, the code would be much more confusing and unorganized. 
+The name of the list being used in this code segment is "img_list". The data in the list represents the image file displayed on the page. The list also consists of the source/label of the image, which is metadata about the image. The list manages complexity in my program by preventing repetition of the code segment for each reference. Without the list, the code would be much more confusing and unorganized. Each time the image was mentioned in the code, all of the list would have to be repeated, creating more room for error and making debugging a lot more difficult. 
 <br>
 
-c)
+3c)
 ```
 if len(pixel) > 3:
                 # grayscale
@@ -161,4 +160,4 @@ d)
  <p hidden id="img_orig{{loop.index}}">{{image.base64}}</p>
                             <p hidden id="img_gray{{loop.index}}">{{image.base64_GRAY}}</p>
 ```
-
+The condition tested by the first call is if the button is clicked and the image is normal, the image will be changed to grayscale. On the other hand, the condition on the second call is if the image is already greyscale, the image will be reverted to the original. The result of the first call is the image changing to greyscale whereas the result of the second call would be the image changing to normal. 
