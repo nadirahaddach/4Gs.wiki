@@ -1,6 +1,8 @@
 # GPA Calculator
 ### goal: to create page that allows students to find GPA for the trimester
 #### Requirements: one list, an input, an algorithm, one procedure, instructions for output, and calls to your student-developed procedure.
+### Brainstorm
+![](https://i.postimg.cc/sxmg01LN/Screen-Shot-2022-02-28-at-11-50-48-AM.png)
 ### [Overview of the CB “Create Performance Task”](https://apcentral.collegeboard.org/pdf/ap-csp-student-task-directions.pdf?course=ap-computer-science-principles)
 ### [Create Task Code](https://github.com/nadirahaddach/4Gs/blob/main/templates/gpa.html)
 ![](https://i.postimg.cc/y6vk3t2h/Screen-Shot-2022-02-27-at-10-49-59-AM.png)
