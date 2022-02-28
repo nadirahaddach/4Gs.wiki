@@ -100,7 +100,7 @@ img class=“img-responsive py-3” id=img{{loop.index}} alt=“” width=“256
 **Written Responses:**
 <br>
 3
-a) The overall purpose of this program is to give students an opportunity to display artwork in a fun and creative way. Students will be able to display their art in different color schemes, giving a different perspective on the work. The functionality shown in the video is the user clicking the greyscale button turning the image grey as well as the user clicking the bluescale button which changes the photo to blue. The input demonstrated here is the user clicking the button, being the input, and the image changing colors, being the output. 
+a) The overall purpose of this program is to give students an opportunity to display artwork in a fun and creative way. Students will be able to display their art in different color schemes, giving a different perspective on the work. It could also be part of an activity to create art and then greyscale it to get a final result. The functionality shown in the video is the user clicking the greyscale button turning the image grey as well as the user clicking the bluescale button which changes the photo to blue. Also, the artwork displays the name of the creator. The video demonstrates inputs and outputs. The input demonstrated here is the user clicking the button, being the input, and the image changing colors, being the output. 
 <br>
 b)
 ```
@@ -149,9 +149,16 @@ if len(pixel) > 3:
                                 <button type="button" id=myImage onclick="changeImage()">Color/Greyscale</button>
                             </div>
 ```
-The identified procedure contributes to the program by giving the function or the page. The greyscale button is one of the main functionalities on the page, it gives the page purpose as without it the page would simply be html. The identified procedure works with backend python code from image.py, this code consists of averaging the data for each pixel to create a grayscale image. This function is then called by the click of a button to switch the image to greyscale and back. 
+The identified procedure contributes to the program by giving the function of the page. The greyscale button is one of the main functionalities on the page, it gives the page purpose as without it the page would simply be html. The procedure allows users to change their image to different scales of color. The identified procedure works with backend python code from image.py, this code consists of averaging the data of each pixel of an image to create a grayscale image. This function is then called by the click of a button to switch the image to greyscale and back. 
 <br>
 d)
-
-
+```
+<div>
+                                <button type="button" id=myImage onclick="changeImage()">Color/Greyscale</button>
+                            </div>
+```
+```
+ <p hidden id="img_orig{{loop.index}}">{{image.base64}}</p>
+                            <p hidden id="img_gray{{loop.index}}">{{image.base64_GRAY}}</p>
+```
 
