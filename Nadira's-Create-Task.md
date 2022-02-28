@@ -40,7 +40,7 @@ the program’s purpose
 def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of static images is defaulted
     if img_list is None:  # info: color_dict is defined with defaults and these are the images showing up
         img_list = [
-            {‘source’: “Ceramics 2”, ‘label’: “Katie Hickman”, ‘file’: “katiergbbb.jpeg”},
+            {‘source’: “Ceramics 2”, ‘label’: “Nadira Haddach”, ‘file’: “lassen-volcano-256.jpg”},
         ]
 ```
 <br>
@@ -106,6 +106,51 @@ b)
 def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of static images is defaulted
     if img_list is None:  # info: color_dict is defined with defaults and these are the images showing up
         img_list = [
-            {‘source’: “Ceramics 2”, ‘label’: “Katie Hickman”, ‘file’: “katiergbbb.jpeg”},
+            {‘source’: “Ceramics 2”, ‘label’: “Nadira Haddach”, ‘file’: “lassen-volcano-256.jpg"},
         ]
 ```
+```
+  for img_dict in img_list:
+        # to fix static images
+        file = path / img_dict['file']
+        print(file)
+
+        img_reference = Image.open(file)
+        img_data = img_reference.getdata()  # https://www.geeksforgeeks.org/python-pil-image-getdata/
+        img_dict['format'] = img_reference.format
+        img_dict['mode'] = img_reference.mode
+        img_dict['size'] = img_reference.size
+
+        # info: Conversion of original Image to Base64, a string format that serves HTML nicely
+        img_dict['base64'] = image_formatter(img_reference, img_dict['format'])
+
+        # info: Numpy is used to allow easy access to data of image, python list
+        img_dict['data'] = numpy.array(img_data)
+        img_dict['hex_array'] = []
+        img_dict['binary_array'] = []
+        # grayscale
+        img_dict['gray_data'] = []
+```
+The name of the list being used in this code segment is "img_list". The data in the list represents the image file displayed on the page. The list also consists of the source/label, metadata about the image. The list manages complexity in my program by preventing repetition of the code segment for each reference. Without the list, the code would be much more confusing and unorganized. 
+
+
+c)
+```
+if len(pixel) > 3:
+                # grayscale
+                img_dict['gray_data'].append((average, average, average, pixel[3]))
+            else:
+                # grayscale
+                img_dict['gray_data'].append((average, average, average))
+```
+```
+<div>
+                                <button type="button" id=myImage onclick="changeImage()">Color/Greyscale</button>
+                            </div>
+```
+The identified procedure contributes to the program by giving the function or the page. The greyscale button is one of the main functionalities on the page, it gives the page purpose as without it the page would simply be html. The identified procedure works with backend python code from image.py, this code consists of averaging the data for each pixel to create a grayscale image. This function is then called by the click of a button to switch the image to greyscale and back. 
+
+d)
+
+
+
