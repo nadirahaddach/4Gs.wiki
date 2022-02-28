@@ -48,3 +48,4 @@ https://user-images.githubusercontent.com/89223526/155898367-f4569395-928d-4aee-
 ![](https://i.postimg.cc/y6vk3t2h/Screen-Shot-2022-02-27-at-10-49-59-AM.png)
 #### Second Call
 ![](https://i.postimg.cc/ZKmQZGsm/Screen-Shot-2022-02-27-at-9-14-23-PM.png)
+#### The conditions tested in the first call are the inputs the user puts in; a, b, b, c, and a. The conditions tested in the second call are the inputs; b, b, b, c, and a. The result of the first call is the GPA of the inputs. This comes out to be 3.2. The result of the second call is the GPA of the inputs. This comes out to be 3. 
