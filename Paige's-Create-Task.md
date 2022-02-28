@@ -30,5 +30,8 @@ Using the list as a parameter the grade calculator will act as a procedure and r
 https://user-images.githubusercontent.com/89223526/155920572-8e050eb1-896e-4da6-9df7-2a973132640f.mov
 https://user-images.githubusercontent.com/89223526/155898367-f4569395-928d-4aee-8a0e-2f644363ff11.mp4
 
+### 2. Written Response
+#### a) The overall purpose of the program is for students to be able to calculate their GPA for the trimester. It allows students to be able to see how their grade reflects on their GPA. GPA is the grade point average of a student's grades they get. Making a easy way for students to find theres will help them in the future. The video, it shows a user inputting their grades. I had them all lower case but the function would still work if some were uppercase. After typing in a letter grade the function takes it in then releases an output. That output, as seen, is the GPA of the five classes. The inputs provided in the video is A, B, and C. Other inputs include D and F but it is not shown in the video. The output in the video was the GPA of the five grades imputed, 3.2. The output can be anywhere between zero and four. 
+
 
 
