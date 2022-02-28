@@ -1,4 +1,11 @@
 # GPA Calculator
+## Table of Contents
+1. [Written Responses](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Create-Task/_edit#written-responses)
+1. [Code Segments](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Create-Task/_edit#code-segments)
+1. [Video Runtime](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Create-Task/_edit#video-runtime)
+1. [Link to the Full Code](https://github.com/nadirahaddach/4Gs/blob/main/templates/maptest.html) 
+1. [Initial Brainstorming](https://github.com/nadirahaddach/4Gs/wiki/Bria%27s-Create-Task/_edit#initial-brainstorming) <br><br>
+
 ### goal: to create page that allows students to find GPA for the trimester
 #### Requirements: one list, an input, an algorithm, one procedure, instructions for output, and calls to your student-developed procedure.
 ### Brainstorm
