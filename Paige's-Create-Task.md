@@ -41,4 +41,4 @@ https://user-images.githubusercontent.com/89223526/155898367-f4569395-928d-4aee-
 #### c)
 ![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
 ![](https://i.postimg.cc/bN0DNdpJ/Screen-Shot-2022-02-27-at-11-05-42-AM.png)
-#### The first program code changes the value into an integer. 
+#### The first program code changes the value that was originally from the input into an integer. This allows the program to calculate the GPA. The second is the button the user click to receive the output. This button calls to the function and gets the output then displays it. The first function takes the values in the lists and uses if statements to figure out what integer should be replaced by it. This makes it easier and faster to find what the integral matches with the input. First, it gets the value from where the user inputs their answer. Then, it creates an if statement stating that if the input is a certain letter then it equals a certain number. If it isn’t that letter it moves on to the next letter. This continues unil the input is the same as the letter in the if statement. 
