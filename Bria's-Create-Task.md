@@ -8,7 +8,10 @@
 * The first program code segment must show how data have been stored in the list.
 ![](https://i.postimg.cc/3wpGX1L1/Screenshot-2022-02-27-152724.png)
 <br>
-* The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.<br>
+
+* The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose.
+<br>
+
 ![](https://i.postimg.cc/yYMYmHwq/Screenshot-2022-02-27-152944.png)
 <br>
 
