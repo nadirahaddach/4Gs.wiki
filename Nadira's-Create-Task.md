@@ -98,9 +98,10 @@ img class=“img-responsive py-3” id=img{{loop.index}} alt=“” width=“256
 <br>
 
 **Written Responses:**
+<br>
 3
 a) The overall purpose of this program is to give students an opportunity to display artwork in a fun and creative way. Students will be able to display their art in different color schemes, giving a different perspective on the work. The functionality shown in the video is the user clicking the greyscale button turning the image grey as well as the user clicking the bluescale button which changes the photo to blue. The input demonstrated here is the user clicking the button, being the input, and the image changing colors, being the output. 
-
+<br>
 b)
 ```
 def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of static images is defaulted
@@ -132,7 +133,7 @@ def image_data(path=Path(“static/rgb/“), img_list=None):  # info: path of st
         img_dict['gray_data'] = []
 ```
 The name of the list being used in this code segment is "img_list". The data in the list represents the image file displayed on the page. The list also consists of the source/label, metadata about the image. The list manages complexity in my program by preventing repetition of the code segment for each reference. Without the list, the code would be much more confusing and unorganized. 
-
+<br>
 
 c)
 ```
@@ -149,7 +150,7 @@ if len(pixel) > 3:
                             </div>
 ```
 The identified procedure contributes to the program by giving the function or the page. The greyscale button is one of the main functionalities on the page, it gives the page purpose as without it the page would simply be html. The identified procedure works with backend python code from image.py, this code consists of averaging the data for each pixel to create a grayscale image. This function is then called by the click of a button to switch the image to greyscale and back. 
-
+<br>
 d)
 
 
