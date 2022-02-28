@@ -1,7 +1,7 @@
 # GPA Calculator
 ## Table of Contents
 1. [Written Responses](https://github.com/nadirahaddach/4Gs/wiki/Paige's-Create-Task#2-video-create-task-runtime)
-2. [Code Segments](https://github.com/nadirahaddach/4Gs/wiki/Paige's-Create-Task#2-video-create-task-runtime)
+2. [Code Segments](https://github.com/nadirahaddach/4Gs/wiki/Paige's-Create-Task#1-program-code)
 3. [Video Runtime](https://github.com/nadirahaddach/4Gs/wiki/Paige's-Create-Task#2-video-create-task-runtime)
 4. [Link to the Full Code](https://github.com/nadirahaddach/4Gs/blob/main/templates/gpa.html) 
 5. [Initial Brainstorming](https://github.com/nadirahaddach/4Gs/wiki/Paige's-Create-Task#brainstorm) <br><br>
