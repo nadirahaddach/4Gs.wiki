@@ -35,5 +35,5 @@ https://user-images.githubusercontent.com/89223526/155898367-f4569395-928d-4aee-
 
 #### b) 
 ![](https://i.postimg.cc/WpYJRHm4/Screen-Shot-2022-02-27-at-11-30-49-AM.png)
-
+![](https://i.postimg.cc/F1XrXb7Z/Screen-Shot-2022-02-27-at-11-03-54-AM.png)
 
