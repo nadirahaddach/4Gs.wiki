@@ -21,11 +21,16 @@
 
 ## Code Snippets
 
-Code Snippet #1:
+### Code Snippet #1:
 
 function loadPreviousQuestion() {currentQuestion--score pop(); generateQuestions(currentQuestion); }
 
+![](https://i.postimg.cc/B609gKr2/Screen-Shot-2022-02-28-at-9-27-48-PM.png)
 
+Code Snippet #2: 
+
+let currentQuestion = 0; let score = []; let selectedAnswersData = []; cost totalQuestions = questions.length;
+![](https://i.postimg.cc/fW1FjXYy/Screen-Shot-2022-03-01-at-2-14-46-AM.png)
 
 
 
